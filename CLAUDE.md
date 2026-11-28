@@ -12,7 +12,7 @@ A personal NUR (Nix User Repository): packages, Home Manager/NixOS modules, and 
 - Build everything CI builds: `make build` (runs `nix-build-uncached ci.nix -A cacheOutputs`); `make all` = fmt + build
 - Build a single package: `nix-build -A <name>` or `nix build .#<name>`
 - `command-code` is unfree, so building it requires allowing unfree: `NIXPKGS_ALLOW_UNFREE=1 nix-build -A command-code` (for the flake: `NIXPKGS_ALLOW_UNFREE=1 nix build --impure .#command-code`)
-- Update packages: run the per-package script `pkgs/<name>/update.sh` — `command-code` bumps to the npm version; `karukan` tracks upstream's default-branch tip via `nix-update --version=branch` (version becomes `<last-release>-unstable-<commit-date>`); `aqua` bumps to the latest GitHub release with plain `nix-update` (lock-suffixed releases like `-lock.0` included). All run daily in CI and auto-commit.
+- Update a package: `nix-update --use-update-script <attr>` — it execs the package's `passthru.updateScript` (a command string running `pkgs/<name>/update.sh`) via the `maintainers/scripts/update.nix` harness with `UPDATE_NIX_*` set. `command-code` bumps to the npm version; `karukan` tracks upstream's default-branch tip via `--version=branch` (version becomes `<last-release>-unstable-<commit-date>`); `aqua` bumps to the latest GitHub release (lock-suffixed releases like `-lock.0` included). CI discovers every package with a `passthru.updateScript` and updates them daily — adding a package to the daily update only needs the passthru entry.
 
 ## Architecture
 
@@ -27,8 +27,8 @@ Adding a package means registering it in several places; the pieces are wired as
 - `flake.nix` — `legacyPackages.<system>` = `default.nix`; `packages` = its derivation-only subset; re-exports `nixosModules`/`homeModules`; `formatter` = alejandra.
 - Modules: `hm-modules/` (Home Manager, exported as `homeModules`) and `nixos-modules/` (NixOS, exported as `nixosModules`). The `claude-auto-retry` module defaults its `package` option to `pkgs.callPackage ../pkgs/claude-auto-retry {}` — modules reference packages by relative path, so renamed packages must update these too.
 - CI (`.github/workflows/`):
-  - `build.yml`: evaluation check + build of `ci.nix -A cacheOutputs` against three nixpkgs branches (nixpkgs-unstable, nixos-unstable, nixos-26.05), pushed to the cachix cache `waq`
-  - `update-pkgs.yml`: daily `update.sh` run, committed as "update pkgs"
+  - `build.yml`: evaluation check + build of `ci.nix -A cacheOutputs` against three nixpkgs branches (nixpkgs-unstable, nixos-unstable, nixos-26.05), pushed to the cachix cache `waq`; on failure a Discord webhook is notified via the `DISCORD_WEBHOOK_URL` secret
+  - `update-pkgs.yml`: daily `nix-update --use-update-script` run over every package with `passthru.updateScript` (discovered dynamically from `default.nix`), committed as "update pkgs"; a partial failure still commits the successful updates while failing the job
 
 ## Notes on specific packages
 
