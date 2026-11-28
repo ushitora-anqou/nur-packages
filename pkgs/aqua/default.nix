@@ -3,8 +3,11 @@
   stdenv,
   fetchFromGitHub,
   buildGoModule,
+  go_1_27,
 }:
-buildGoModule rec {
+# aqua's go.mod requires go >= 1.27.3, newer than the default go on some
+# nixpkgs channels (1.26.x), so pin the go 1.27 toolchain.
+buildGoModule.override {go = go_1_27;} rec {
   pname = "aqua";
   version = "2.40.0";
 
