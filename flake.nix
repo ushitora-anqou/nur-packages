@@ -14,5 +14,13 @@
       # homeModules = import ./home-modules;
       # darwinModules = import ./darwin-modules;
       # flakeModules = import ./flake-modules;
+
+      modules = {
+        nixos.default = {
+          nixpkgs.overlays = final: prev: import ./default.nix {
+            pkgs = prev;
+          };
+        };
+      };
     };
 }
