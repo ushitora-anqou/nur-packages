@@ -17,7 +17,6 @@
   overlays = import ./overlays; # nixpkgs overlays
 
   command-code = pkgs.callPackage ./pkgs/command-code {};
+  grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
-  # some-qt5-package = pkgs.libsForQt5.callPackage ./pkgs/some-qt5-package { };
-  # ...
 }
