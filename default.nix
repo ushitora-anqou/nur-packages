@@ -14,7 +14,7 @@
   # `darwinModules` and `flakeModules` names are special
   lib = import ./lib { inherit pkgs; }; # functions
   nixosModules = import ./nixos-modules; # NixOS modules
-  # homeModules = { }; # Home Manager modules
+  homeModules = import ./hm-modules; # Home Manager modules
   # darwinModules = { }; # nix-darwin modules
   # flakeModules = { }; # flake-parts modules
   overlays = import ./overlays; # nixpkgs overlays
