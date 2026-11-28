@@ -18,6 +18,7 @@ jobs:
       - name: Run update scripts
         run: |
           pkgs/command-code/update.sh
+          pkgs/aqua/update.sh
           pkgs/karukan/update.sh
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:

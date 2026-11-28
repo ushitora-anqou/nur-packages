@@ -12,7 +12,7 @@ A personal NUR (Nix User Repository): packages, Home Manager/NixOS modules, and 
 - Build everything CI builds: `make build` (runs `nix-build-uncached ci.nix -A cacheOutputs`); `make all` = fmt + build
 - Build a single package: `nix-build -A <name>` or `nix build .#<name>`
 - `command-code` is unfree, so building it requires allowing unfree: `NIXPKGS_ALLOW_UNFREE=1 nix-build -A command-code` (for the flake: `NIXPKGS_ALLOW_UNFREE=1 nix build --impure .#command-code`)
-- Update packages: run the per-package script `pkgs/<name>/update.sh` — `command-code` bumps to the npm version; `karukan` tracks upstream's default-branch tip via `nix-update --version=branch`, which rewrites `version` to `<last-release>-unstable-<commit-date>` and refreshes `hash`/`cargoHash`. Both run daily in CI and auto-commit.
+- Update packages: run the per-package script `pkgs/<name>/update.sh` — `command-code` bumps to the npm version; `karukan` tracks upstream's default-branch tip via `nix-update --version=branch` (version becomes `<last-release>-unstable-<commit-date>`); `aqua` bumps to the latest GitHub release with plain `nix-update` (lock-suffixed releases like `-lock.0` included). All run daily in CI and auto-commit.
 
 ## Architecture
 
@@ -35,3 +35,4 @@ Adding a package means registering it in several places; the pieces are wired as
 - `command-code`: upstream tarball ships a broken lockfile; `postPatch` overwrites it with the vendored `package.json`/`package-lock.json` in the package dir. Version bumps go through `update.sh`, which regenerates both — don't edit them by hand.
 - `karukan`: two-output (`out` = fcitx5 addon, `cli` = workspace binaries) Rust + CMake hybrid build. The `RUSTFLAGS`, `postPatch`, and custom phases exist so that the CMake-triggered `cargo build` resolves the exact same units as the manual one; read the comments in `pkgs/karukan/default.nix` before touching the build phases.
 - `grim`: upstream v1.5.0 plus a backported patch (`0001-render-make-transformations-in-geometry-space.patch`) fixing fractional-scaling blurriness.
+- `aqua`: pinned to `go_1_27` via `buildGoModule.override` — upstream's go.mod requires go >= 1.27.3 while some nixpkgs channels still default to go 1.26; without the pin the vendorHash rebuild in the update script fails (`GOTOOLCHAIN=local` forbids auto-download).
