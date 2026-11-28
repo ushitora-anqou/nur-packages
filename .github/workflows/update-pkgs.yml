@@ -43,3 +43,7 @@ jobs:
           commit_message: "update pkgs"
           branch: main
           commit_options: "--no-verify --signoff"
+          # The default author (github.actor) is a bare username, which git
+          # rejects unless it matches an existing author; author the commit as
+          # the github-actions bot instead.
+          commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
