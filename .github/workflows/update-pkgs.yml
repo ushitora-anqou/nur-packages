@@ -1,0 +1,25 @@
+name: "Update pkgs"
+on:
+  schedule:
+    - cron: "34 6 * * *"
+  workflow_dispatch:
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+            access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
+      - name: Run update scripts
+        run: |
+          pkgs/command-code/update.sh
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "update pkgs"
+          branch: main
+          commit_options: "--no-verify --signoff"
