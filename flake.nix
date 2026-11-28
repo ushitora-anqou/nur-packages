@@ -17,9 +17,9 @@
 
       modules = {
         nixos.default = {
-          nixpkgs.overlays = final: prev: import ./default.nix {
+          nixpkgs.overlays = [(final: prev: import ./default.nix {
             pkgs = prev;
-          };
+          })];
         };
       };
     };
