@@ -20,11 +20,7 @@
     modules = {
       nixos.default = {
         nixpkgs.overlays = [
-          (final: prev: {
-            anqou-nur = import ./default.nix {
-              pkgs = prev;
-            };
-          })
+          (import ./overlay.nix)
         ];
       };
     };
