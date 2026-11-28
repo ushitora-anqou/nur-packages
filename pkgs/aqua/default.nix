@@ -9,16 +9,16 @@
 # nixpkgs channels (1.26.x), so pin the go 1.27 toolchain.
 buildGoModule.override {go = go_1_27;} rec {
   pname = "aqua";
-  version = "2.40.0";
+  version = "2.67.0-lock.0";
 
   src = fetchFromGitHub {
     owner = "aquaproj";
     repo = "aqua";
     rev = "v${version}";
-    hash = "sha256-pl8de7eQVuhOdJ2kHIFZtYrIFPL7j7lcp2goe6c0i+k=";
+    hash = "sha256-FYADXXmgGajYVPEgC3BRUejGsCxxVU3V+nmdfz0M+Yw=";
   };
 
-  vendorHash = "sha256-0GdnIGeZF2xJxqviszFcSq98QpbnyOkwsDiTiQaaUYU=";
+  vendorHash = "sha256-9EfrHa5UZoDgUshTjsy3mpkKUHBmSOuZnT5SAsCNWTA=";
 
   subPackages = ["./cmd/aqua"];
 
