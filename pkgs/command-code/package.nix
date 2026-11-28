@@ -1,0 +1,46 @@
+# Thanks to: https://github.com/NixOS/nixpkgs/pull/548781
+{
+  lib,
+  buildNpmPackage,
+  fetchzip,
+  skipUpdates ? true,
+}:
+buildNpmPackage (finalAttrs: {
+  pname = "command-code";
+  version = "1.93.5";
+
+  __structuredAttrs = true;
+
+  src = fetchzip {
+    url = "https://registry.npmjs.org/command-code/-/command-code-${finalAttrs.version}.tgz";
+    hash = "sha256-wxDOdR6vKC0EMAuKGRLYm5ANgGY3hvNeo3GkMQx4oLI=";
+  };
+
+  # required until https://github.com/CommandCodeAI/command-code/issues/621 is fixed
+  postPatch = ''
+    cp ${./package.json} package.json
+    cp ${./package-lock.json} package-lock.json
+  '';
+
+  npmDepsHash = "sha256-JUwnOyH03qRJsmoK39EhwzlPpp0xmpLK12Yx80/u3Kw=";
+
+  dontNpmBuild = true;
+
+  makeWrapperArgs = lib.optionals skipUpdates [
+    "--set-default"
+    "COMMANDCODE_SKIP_UPDATES"
+    "1"
+  ];
+
+  passthru.updateScript = ./update.sh;
+
+  meta = {
+    description = "Coding agent that continuously learns your coding taste";
+    homepage = "https://commandcode.ai/";
+    downloadPage = "https://www.npmjs.com/package/command-code";
+    changelog = "https://commandcode.ai/changelog";
+    license = lib.licenses.unfree;
+    #maintainers = with lib.maintainers; [ malix ];
+    mainProgram = "command-code";
+  };
+})
