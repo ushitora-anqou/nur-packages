@@ -12,7 +12,7 @@ A personal NUR (Nix User Repository): packages, Home Manager/NixOS modules, and 
 - Build everything CI builds: `make build` (runs `nix-build-uncached ci.nix -A cacheOutputs`); `make all` = fmt + build
 - Build a single package: `nix-build -A <name>` or `nix build .#<name>`
 - `command-code` is unfree, so building it requires allowing unfree: `NIXPKGS_ALLOW_UNFREE=1 nix-build -A command-code` (for the flake: `NIXPKGS_ALLOW_UNFREE=1 nix build --impure .#command-code`)
-- Update `command-code`: `pkgs/command-code/update.sh` (runs daily in CI and auto-commits)
+- Update packages: run the per-package script `pkgs/<name>/update.sh` — `command-code` bumps to the npm version; `karukan` tracks upstream's default-branch tip via `nix-update --version=branch`, which rewrites `version` to `<last-release>-unstable-<commit-date>` and refreshes `hash`/`cargoHash`. Both run daily in CI and auto-commit.
 
 ## Architecture
 
