@@ -30,6 +30,11 @@ buildGoModule.override {go = go_1_27;} rec {
     "-s -w -X main.version=v${version} -X main.revision=v${version} -X main.build=v${version}"
   ];
 
+  # Command string, not a path: nix-update --use-update-script executes it
+  # with the repository root as the working directory, and the script must
+  # run from the real checkout.
+  passthru.updateScript = "pkgs/aqua/update.sh";
+
   meta = with lib; {
     description = " Declarative CLI Version manager written in Go. Support Lazy Install, Registry, and continuous update with Renovate. CLI version is switched seamlessly";
     homepage = "https://github.com/aquaproj/aqua";

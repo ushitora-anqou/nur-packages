@@ -119,6 +119,11 @@ rustPlatform.buildRustPackage (finalAttrs: {
     runHook postInstall
   '';
 
+  # Command string, not a path: nix-update --use-update-script executes it
+  # with the repository root as the working directory, and the script must
+  # run from the real checkout.
+  passthru.updateScript = "pkgs/karukan/update.sh";
+
   meta = {
     outputsToInstall = [
       "out"

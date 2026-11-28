@@ -1,5 +1,5 @@
 #!/usr/bin/env nix-shell
-#!nix-shell -i bash -p nodejs jq nix-update
+#!nix-shell -i bash -p nodejs jq nix-update git
 
 set -euo pipefail
 

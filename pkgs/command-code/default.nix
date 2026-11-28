@@ -32,7 +32,10 @@ buildNpmPackage (finalAttrs: {
     "1"
   ];
 
-  passthru.updateScript = ./update.sh;
+  # Command string, not a path: the script writes package.json/package-lock.json
+  # next to itself and must run from the real checkout, whereas a path would be
+  # copied to the store before nix-update --use-update-script executes it.
+  passthru.updateScript = "pkgs/command-code/update.sh";
 
   meta = {
     description = "Coding agent that continuously learns your coding taste";
