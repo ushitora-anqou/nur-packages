@@ -31,6 +31,5 @@ buildGoModule rec {
     description = " Declarative CLI Version manager written in Go. Support Lazy Install, Registry, and continuous update with Renovate. CLI version is switched seamlessly";
     homepage = "https://github.com/aquaproj/aqua";
     license = licenses.mit;
-    maintainers = with maintainers; [anqou];
   };
 }
