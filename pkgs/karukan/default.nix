@@ -11,7 +11,7 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "karukan";
-  version = "0.1.0";
+  version = "0.1.0-unstable-2026-11-21";
 
   # out: fcitx5 addon
   # cli: command line tools (karukan-dict, sudachi-dict, ajimee-bench,
@@ -24,11 +24,11 @@ rustPlatform.buildRustPackage (finalAttrs: {
   src = fetchFromGitHub {
     owner = "togatoga";
     repo = "karukan";
-    rev = "4ed2450a4389c01cb8c929fabde419236eb11d53";
-    hash = "sha256-Lv+a/JUeGX9pYvsquyyQlJHNG43AIoHg2caP87CvYvM=";
+    rev = "2f0a00a1802538b668e11b49760d4a97f717b637";
+    hash = "sha256-Qkubj92MZM7EfoWJKg0mCCrPDxNWkjz/YYsEa7Fs6JY=";
   };
 
-  cargoHash = "sha256-CrXHM/wbCYNYDY9cyXywu3GbVvcqT8Hx9m3NKNKkAD8=";
+  cargoHash = "sha256-ZsO9FZ2GotgsoB9Nb9mSqZzGCIkfc3tX5XUWv5rqzFg=";
 
   # The Rust workspace is compiled exactly once and shared by both outputs, so
   # the `cargo build` run by the CMake addon build must resolve the exact same
