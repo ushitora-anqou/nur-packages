@@ -5,7 +5,6 @@
   openssl,
   pkg-config,
   rustPlatform,
-  breakpointHook,
   kdePackages,
   fcitx5,
 }:
@@ -46,6 +45,14 @@ rustPlatform.buildRustPackage (finalAttrs: {
   #   build the same unit set.
   RUSTFLAGS = "-C target-cpu=native";
 
+  # nixpkgs-unstable's cargo-setup-hook exports AWS_LC_SYS_USE_SYSTEM=1 for
+  # every Rust build, which makes aws-lc-sys require a system AWS-LC. Nixpkgs'
+  # openssl does not ship the AWS-LC headers, so the build script panics with
+  # "AWS_LC_SYS_USE_SYSTEM=1 requires a system-installed AWS-LC". Build the
+  # vendored AWS-LC instead; no other crate in this workspace wants a system
+  # library from that hook.
+  dontCargoUseSystemLibs = true;
+
   nativeBuildInputs = [
     cmake
     kdePackages.extra-cmake-modules
@@ -53,8 +60,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
     pkg-config
     rustPlatform.bindgenHook # cf. https://github.com/NixOS/nixpkgs/issues/52447#issuecomment-1915060425
     fcitx5
-
-    breakpointHook
   ];
 
   buildInputs = [
