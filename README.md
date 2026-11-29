@@ -11,3 +11,9 @@ The following files are forked from external sources:
 - `pkgs/grim`
   - patch: https://gist.github.com/lo48576/c0e445246cdbbfcf42badd1663873c1f
   - `default.nix`: https://github.com/NixOS/nixpkgs/blob/55d85fbb35fcfae2e01c8fc6da1b65bb187850c9/pkgs/by-name/gr/grim/package.nix
+- `pkgs/siano`
+  - patches:
+    - https://lore.kernel.org/linux-media/20261018054403.76055-1-ryotaro.banno@gmail.com/
+    - https://lore.kernel.org/linux-media/20260830134011.8582-1-pengpeng@iscas.ac.cn/
+    - https://lore.kernel.org/linux-media/20261007112257.1888-1-yogeshgaur.83@gmail.com/
+    - https://lore.kernel.org/linux-media/09b616df-ea9f-4ea1-86be-ab600119f9ae@I-love.SAKURA.ne.jp/
