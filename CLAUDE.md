@@ -28,7 +28,7 @@ Adding a package means registering it in several places; the pieces are wired as
 - Modules: `hm-modules/` (Home Manager, exported as `homeModules`) and `nixos-modules/` (NixOS, exported as `nixosModules`). The `claude-auto-retry` module defaults its `package` option to `pkgs.callPackage ../pkgs/claude-auto-retry {}` — modules reference packages by relative path, so renamed packages must update these too.
 - CI (`.github/workflows/`):
   - `build.yml`: evaluation check + build of `ci.nix -A cacheOutputs` against three nixpkgs branches (nixpkgs-unstable, nixos-unstable, nixos-26.05), pushed to the cachix cache `waq`; on failure a Discord webhook is notified via the `DISCORD_WEBHOOK_URL` secret
-  - `update-pkgs.yml`: daily `nix-update --use-update-script` run over every package with `passthru.updateScript` (discovered dynamically from `default.nix`), committed as "update pkgs"; a partial failure still commits the successful updates while failing the job
+  - `update-pkgs.yml`: daily `nix-update --use-update-script` run over every package with `passthru.updateScript` (discovered dynamically from `default.nix`), committed as "update pkgs"; a partial failure still commits the successful updates while failing the job, and a failed run notifies the same Discord webhook
 
 ## Notes on specific packages
 
