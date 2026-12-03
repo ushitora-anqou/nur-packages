@@ -1,6 +1,6 @@
 {
   "name": "command-code",
-  "version": "1.93.6",
+  "version": "1.94.0",
   "description": "Command Code, coding agent that continuously learns your coding taste. Best coding agent for open models.",
   "type": "module",
   "engines": {
@@ -54,7 +54,6 @@
     "commander": "^14.0.0",
     "dedent": "^1.7.2",
     "diff": "^8.0.3",
-    "dotenv": "^17.2.1",
     "drizzle-orm": "^0.45.2",
     "fast-wrap-ansi": "^0.2.2",
     "figures": "^6.1.0",
