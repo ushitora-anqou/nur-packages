@@ -16,27 +16,7 @@ jobs:
           extra_nix_config: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
       - name: Run update scripts
-        run: |
-          attrs="$(nix-instantiate --eval --json --strict -E '
-            let
-              np = import <nixpkgs> { };
-              nurPkgs = import ./. { };
-              hasUpdateScript = n: v:
-                np.lib.isDerivation v && (v.passthru or { }) ? updateScript;
-            in
-              builtins.attrNames (np.lib.filterAttrs hasUpdateScript nurPkgs)
-          ')"
-          echo "Packages with passthru.updateScript:$attrs"
-          failed=""
-          for attr in $(echo "$attrs" | jq -r '.[]'); do
-            echo "::group::Update $attr"
-            nix shell -f '<nixpkgs>' nix-update -c nix-update --use-update-script "$attr" || failed="$failed $attr"
-            echo "::endgroup::"
-          done
-          if [ -n "$failed" ]; then
-            echo "Update failed for:$failed"
-            exit 1
-          fi
+        run: make update
       - uses: stefanzweifel/git-auto-commit-action@v7
         if: ${{ !cancelled() }}
         with:
