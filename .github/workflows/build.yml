@@ -71,6 +71,8 @@ jobs:
             --drv-path --show-trace \
             -I "nixpkgs=$(nix-instantiate --find-file nixpkgs)" \
             -I "$PWD"
+      - name: Check evaluation as external flake
+        run: nix-instantiate --eval --strict --show-trace tests/overlay-eval.nix
       - name: Build nix packages
         run: nix shell -f '<nixpkgs>' nix-build-uncached -c nix-build-uncached ci.nix -A cacheOutputs
       - name: Trigger NUR update
