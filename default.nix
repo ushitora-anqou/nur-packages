@@ -6,8 +6,7 @@
 # Having pkgs default to <nixpkgs> is fine though, and it lets you use short
 # commands such as:
 #     nix-build -A mypackage
-{pkgs ? import <nixpkgs> {}}:
-{
+{pkgs ? import <nixpkgs> {}}: {
   # The `lib`, `overlays`, `nixosModules`, `homeModules`,
   # `darwinModules` and `flakeModules` names are special
   lib = import ./lib {inherit pkgs;}; # functions
@@ -23,5 +22,5 @@
   grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
+  inherit (pkgs.callPackage ./pkgs/k3s {}) k3s_1_37;
 }
-// (pkgs.callPackage ./pkgs/k3s {})
