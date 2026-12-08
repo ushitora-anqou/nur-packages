@@ -33,9 +33,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
   # the `cargo build` run by the CMake addon build must resolve the exact same
   # units as ours, or cargo would recompile a large part of the graph:
   #
-  # * RUSTFLAGS must match what CMake uses: fcitx5-addon's CMakeLists
+  # * Neither side may set RUSTFLAGS: fcitx5-addon's CMakeLists
   #   (KARUKAN_NATIVE, ON by default) wraps its `cargo build` with
-  #   RUSTFLAGS="-C target-cpu=native" unless RUSTFLAGS is already set.
+  #   RUSTFLAGS="-C target-cpu=native" unless RUSTFLAGS is already set, so the
+  #   option is turned off in cmakeFlags below.
   # * The package selection must match, too: upstream passes
   #   `-p karukan-fcitx5`, which resolves features for the fcitx5 crate graph
   #   only. That differs from the feature unification of a full workspace
@@ -43,7 +44,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   #   of shared dependencies (tokio, serde, llama-cpp-2, ...), recompiling
   #   them. The postPatch below drops `-p karukan-fcitx5` so both invocations
   #   build the same unit set.
-  RUSTFLAGS = "-C target-cpu=native";
+  cmakeFlags = ["-DKARUKAN_NATIVE=OFF"];
 
   # nixpkgs-unstable's cargo-setup-hook exports AWS_LC_SYS_USE_SYSTEM=1 for
   # every Rust build, which makes aws-lc-sys require a system AWS-LC. Nixpkgs'
@@ -73,7 +74,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   postPatch = ''
     # Make CMake's cargo invocation identical to ours in buildPhase (see the
-    # RUSTFLAGS comment). Building the whole workspace is a superset of
+    # comment on cmakeFlags). Building the whole workspace is a superset of
     # building karukan-fcitx5, so the custom target's semantics are preserved.
     substituteInPlace karukan-im/fcitx5/fcitx5-addon/CMakeLists.txt \
       --replace-fail "-p karukan-fcitx5" ""
