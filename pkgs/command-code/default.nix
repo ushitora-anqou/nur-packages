@@ -7,13 +7,13 @@
 }:
 buildNpmPackage (finalAttrs: {
   pname = "command-code";
-  version = "1.96.2";
+  version = "1.96.3";
 
   __structuredAttrs = true;
 
   src = fetchzip {
     url = "https://registry.npmjs.org/command-code/-/command-code-${finalAttrs.version}.tgz";
-    hash = "sha256-Ta/FcZqg0y3OxkpG00Pv7Er6jFwDquhGgo2oX54ZKEg=";
+    hash = "sha256-9NDKa50GG8EfoAREKM8GQy9Awj0b7DpOIGUBrN+42fk=";
   };
 
   # required until https://github.com/CommandCodeAI/command-code/issues/621 is fixed
@@ -22,7 +22,7 @@ buildNpmPackage (finalAttrs: {
     cp ${./package-lock.json} package-lock.json
   '';
 
-  npmDepsHash = "sha256-gD38v3TBbdh8fPibNgjzpkJNlVwHCLoOvDAYXLwygHM=";
+  npmDepsHash = "sha256-THDqV0rQVTmxNOpaIEqoowiyDd7HAMg8PIFhv4dViLQ=";
 
   dontNpmBuild = true;
 
