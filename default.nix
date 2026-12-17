@@ -21,6 +21,7 @@
   command-code = pkgs.callPackage ./pkgs/command-code {};
   grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
+  inherit (pkgs.callPackage ./pkgs/elasticsearch8 {}) elasticsearch8 elasticsearch8-plugins elasticsearch8-sudachi-dictionary elasticsearch8-src;
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
   inherit (pkgs.callPackage ./pkgs/k3s {}) k3s_1_37;
 }
