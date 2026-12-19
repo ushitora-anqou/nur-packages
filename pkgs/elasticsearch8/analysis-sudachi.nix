@@ -6,13 +6,13 @@
   git,
   openjdk17,
 }: let
-  esVersion = "8.19.26";
+  esVersion = "8.19.25";
   pluginVersion = "3.6.0";
 in
   # elasticsearch-sudachi v3.6.0 のリリース zip は ES 8.19.15 向けしか存在
   # しない。ES は起動時に plugin-descriptor.properties の elasticsearch.version
   # を実行中のバージョンと厳密比較するため (PluginsUtils.verifyCompatibility)、
-  # バージョンが一致しないと 8.19.26 では起動拒否される。そのため engineVersion
+  # バージョンが一致しないと 8.19.25 では起動拒否される。そのため engineVersion
   # を指定してソースからビルドする (Dockerfile と同じ手順)。
   #
   # FOD (fixed-output derivation) にしているのは、gradle がビルド時にネットワー
@@ -115,7 +115,7 @@ in
 
     outputHashMode = "recursive";
     outputHashAlgo = "sha256";
-    outputHash = "sha256-AJM5atsKWIymznmKp13EixInhzjiBeUf+7OBlxVQlTM=";
+    outputHash = "sha256-vcP7lDzINMGN662h2BVIDosGrDdsMk5LJ2psiYkGae8=";
 
     meta = {
       description = "Japanese (Sudachi) analysis plugin for Elasticsearch";

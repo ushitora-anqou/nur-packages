@@ -6,7 +6,7 @@
 }: let
   # analysis-sudachi と違い、Elastic 公式の配布物はバージョン完全一致の zip が
   # 提供されるため、ビルド不要で fetchurl するだけでよい。
-  esVersion = "8.19.26";
+  esVersion = "8.19.25";
 in
   stdenvNoCC.mkDerivation {
     pname = "elasticsearch-analysis-icu";
@@ -14,7 +14,7 @@ in
 
     src = fetchurl {
       url = "https://artifacts.elastic.co/downloads/elasticsearch-plugins/analysis-icu/analysis-icu-${esVersion}.zip";
-      hash = "sha256-gjSDVkNUYHHDR3wI1ux8zvIcqUaInEd7QWoSp/GIpSg=";
+      hash = "sha256-wz1E0x7kCQN/MGrUjJI6rYsyZVAav7F+DCTSdOaLlsE=";
     };
 
     dontUnpack = true;

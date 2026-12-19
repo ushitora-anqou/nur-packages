@@ -2,112 +2,99 @@
   lib,
   stdenv,
   fetchurl,
+  replaceVars,
   makeWrapper,
-  openjdk25,
+  bash,
+  util-linuxMinimal,
+  gnugrep,
+  coreutils,
   autoPatchelfHook,
   zlib,
+  jdk25_headless,
+  versionCheckHook,
 }: let
-  version = "8.19.26";
-
-  tarball = let
-    dist =
-      {
-        x86_64-linux = {
-          urlSuffix = "linux-x86_64";
-          hash = "sha256-dBwBHDMVWgpSVxdDZihHYvL1+DjHgeyCjwF2Oy9S2vw=";
-        };
-        aarch64-linux = {
-          urlSuffix = "linux-aarch64";
-          hash = "sha256-6esKGqob++RlM/fePXXnNeDtQpq2xtfkr72FdvOKeVk=";
-        };
-      }.${
-        stdenv.hostPlatform.system
-      } or (throw "unsupported system: ${stdenv.hostPlatform.system}");
-  in
-    fetchurl {
-      url = "https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-${version}-${dist.urlSuffix}.tar.gz";
-      inherit (dist) hash;
-      # fetchurl はデフォルトで preferLocalBuild = true だが、それだと ci.nix
-      # の isCacheable に引っかかって NUR CI が cachix に push してくれない。
-      # elasticsearch8-src 経由で CI にキャッシュさせるため無効化する。
-      preferLocalBuild = false;
-    };
+  info = lib.splitString "-" stdenv.hostPlatform.system;
+  arch = lib.elemAt info 0;
+  plat = lib.elemAt info 1;
+  hashes = {
+    x86_64-linux = "sha512-hgj4DQNyljGxJ27S8Of+ana/jGA8bNAz+1MSFM5O6qwgMRTk8DojLWBsJIxGUKpx7eu8Zv06qDtK7/1QOEjKNA==";
+    aarch64-linux = "sha512-dEBWBGyAtvCPxyGmCQQHFu92LtQGz1gA+3O2nBBBqkyrJp7p6w9bZ0VnkB27Vv9xUssyd47ElhLMZdPl4EGlAw==";
+    aarch64-darwin = "sha512-fkNT0mhFQz5G497DieAohC1MpUqHu5jUg3wT8Bk+WBvCcdq9C0tH1XvNJSM3AdFOs5LmJwaUa/rtoDc1GW999A==";
+  };
 in
-  # nixpkgs の elasticsearch (7.17.27) は EOL + CVE 登録済みで、かつ 8.x 系は
-  # SSPL/Elastic License 2.0 のため nixpkgs から除去されている。そのため
-  # Elastic 公式の tarball から自前でパッケージする。
-  # 構成は nixpkgs の pkgs/servers/search/elasticsearch/7.x.nix が原型。
-  stdenv.mkDerivation {
+  stdenv.mkDerivation (finalAttrs: {
     pname = "elasticsearch";
-    inherit version;
-    src = tarball;
+    version = "8.19.25";
 
-    # NixOS の services.elasticsearch モジュールは ES_HOME を dataDir に向けて
-    # 動作する前提 (lib / modules / plugins は dataDir への symlink)。素の
-    # elasticsearch-env は ES_HOME をスクリプトの配置場所 (= read-only な nix
-    # store) から推定するため、7.x の es-home-6.x.patch と同様に環境変数の
-    # ES_HOME を必須化する。
-    patches = [./es-home-8.x.patch];
+    __structuredAttrs = true;
+    strictDeps = true;
 
-    nativeBuildInputs = [
-      makeWrapper
-      autoPatchelfHook
-    ];
+    src = fetchurl {
+      url = "https://artifacts.elastic.co/downloads/elasticsearch/${finalAttrs.pname}-${finalAttrs.version}-${plat}-${arch}.tar.gz";
+      hash = hashes.${stdenv.hostPlatform.system} or (throw "Unknown architecture");
+    };
+
+    nativeBuildInputs =
+      [
+        makeWrapper
+      ]
+      ++ lib.optional (!stdenv.hostPlatform.isDarwin) autoPatchelfHook;
 
     buildInputs = [
-      # lib/platform/linux-*/libvec.so が libstdc++ を必要とする。
-      stdenv.cc.cc
+      bash
+      util-linuxMinimal
       zlib
+    ];
+
+    runtimeDependencies = [zlib];
+
+    patches = [
+      (replaceVars ./elasticsearch-env.patch {jdk = jdk25_headless;})
     ];
 
     installPhase = ''
       runHook preInstall
 
       mkdir -p $out
-      # jdk/ は同梱 JDK。ここでは除外し、ES_JAVA_HOME で nixpkgs の
-      # openjdk25 を使わせる。bin/ の起動スクリプトは ES_JAVA_HOME が
-      # セットされている場合はそれを優先する (JAVA_HOME は無視される)。
-      # openjdk25 にする理由: ES 8.19 は JDK 23 未満で
-      # -Djava.locale.providers=SPI,COMPAT を注入し (SystemJvmOptions)、SPI が
-      # IsoCalendarDataProvider をインスタンス化する際に 8.18+ の entitlements
-      # フレームワークが JVM グローバル状態の変更として拒否して起動に失敗する
-      # (JDK 23+ では COMPAT 相当が CLDR に置き換わり問題が起きない)。
-      # 同梱 JDK が 27 なのもこのため。
       cp -R bin config lib modules plugins $out
 
       chmod +x $out/bin/*
-      chmod -x $out/bin/elasticsearch-sql-cli-${version}.jar
+
+      wrapProgram $out/bin/elasticsearch \
+        --prefix PATH : "${
+        lib.makeBinPath [
+          util-linuxMinimal
+          coreutils
+          gnugrep
+        ]
+      }"
 
       runHook postInstall
     '';
 
-    postFixup = ''
-      # 7.x.nix と同じく、NixOS の services.elasticsearch モジュールと
-      # 手動デバッグで使う 2 つの CLI だけ ES_JAVA_HOME を固定する。
-      # (elasticsearch-cli / elasticsearch-env / elasticsearch-env-from-file は
-      # source されるライブラリスクリプトなので wrap してはいけない。
-      # elasticsearch-sql-cli-*.jar はスクリプトではないので wrap しない。)
-      for f in elasticsearch elasticsearch-plugin; do
-        wrapProgram $out/bin/$f --set ES_JAVA_HOME "${openjdk25}"
-      done
-    '';
+    nativeInstallCheckInputs = [versionCheckHook];
+    versionCheckProgramArg = "--version";
+    doInstallCheck = true;
 
-    passthru = {
-      # 8.x 系は meta.license が非 free のため ci.nix の対象外 (ビルドされず
-      # キャッシュされない)。かわりに tarball の fetchurl (FOD) を
-      # elasticsearch8-src としてトップレベル attr からも公開し、CI に
-      # キャッシュさせる。サーバー本体のアンパックビルドは消費側が行う。
-      src = tarball;
-    };
+    passthru.updateScript = ./update.sh;
 
     meta = {
-      description = "Open Source, Distributed, RESTful Search Engine (8.x, self-packaged)";
-      homepage = "https://www.elastic.co/elasticsearch";
+      description = "Open Source, Distributed, RESTful Search Engine";
       sourceProvenance = with lib.sourceTypes; [
         binaryBytecode
         binaryNativeCode
       ];
-      license = lib.licenses.elastic20;
-      platforms = ["x86_64-linux" "aarch64-linux"];
+      license = with lib.licenses;
+        OR [
+          agpl3Only
+          elastic20
+          sspl
+        ];
+      platforms = lib.attrNames hashes;
+      maintainers = with lib.maintainers; [
+        kiara
+        basvandijk
+      ];
+      mainProgram = "elasticsearch";
     };
-  }
+  })
