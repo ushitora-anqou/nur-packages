@@ -16,6 +16,8 @@ jobs:
           extra_nix_config: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
       - name: Run update scripts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: make update
       - uses: stefanzweifel/git-auto-commit-action@v7
         if: ${{ !cancelled() }}
