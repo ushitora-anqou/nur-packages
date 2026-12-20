@@ -20,3 +20,8 @@ The following files are forked from external sources:
     - https://lore.kernel.org/linux-media/20260830134011.8582-1-pengpeng@iscas.ac.cn/
     - https://lore.kernel.org/linux-media/20261007112257.1888-1-yogeshgaur.83@gmail.com/
     - https://lore.kernel.org/linux-media/09b616df-ea9f-4ea1-86be-ab600119f9ae@I-love.SAKURA.ne.jp/
+- `pkgs/elasticsearch`
+  - https://github.com/NixOS/nixpkgs/pull/525946
+  - https://github.com/NixOS/nixpkgs/blob/27748b90c0047314fd8dd831b553d6c313ac44ea/pkgs/servers/search/elasticsearch/plugins.nix
+- `pkgs/sudachidict`
+  - https://github.com/NixOS/nixpkgs/tree/27748b90c0047314fd8dd831b553d6c313ac44ea/pkgs/by-name/su/sudachidict
