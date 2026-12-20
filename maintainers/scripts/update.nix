@@ -13,7 +13,7 @@
 
   nurPkgs = import ../.. {inherit pkgs;};
   pkg = nurPkgs.${package};
-  updateScript = pkg.passthru.updateScript;
+  updateScript = map toString (lib.toList pkg.passthru.updateScript);
 in
   pkgs.mkShell {
     # The update scripts provide their own dependencies via their nix-shell
@@ -29,6 +29,6 @@ in
       export UPDATE_NIX_OLD_VERSION=${lib.escapeShellArg (pkg.version or (builtins.parseDrvName pkg.name).version)}
       export UPDATE_NIX_ATTR_PATH=${lib.escapeShellArg package}
 
-      exec ${lib.escapeShellArgs (lib.toList updateScript)}
+      exec ${lib.escapeShellArgs updateScript}
     '';
   }
