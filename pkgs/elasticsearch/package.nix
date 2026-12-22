@@ -17,14 +17,14 @@
   arch = lib.elemAt info 0;
   plat = lib.elemAt info 1;
   hashes = {
-    x86_64-linux = "sha512-LB8Te6NzVfZTQB37cadh8KIMkqxlcHA1wRgTC8fKaJJAZwX5udSKU9xEvkGm+kN74FxkBfNXYigHBDuCwtl85A==";
-    aarch64-linux = "sha512-b1dMvxnNL4NZD3KAXzf1sPg0T+8pcKCHc44dqA9MJ5R2/OEjz6cvAXI5yxfkTExRJ9WHui3qrYypu+4znFkh9Q==";
-    aarch64-darwin = "sha512-f+/Mu9ZwqYAJil4CmD3QEWqr8H42iqohqkH8znnntxG7ATprrO6dREHqSSoN1YqnKirdn/IdAXpJR8l2J2jMJg==";
+    x86_64-linux = "sha512-3OrqAxjcqmKu41l6EqnNXj9GDvOlh5edNJqtcO3E2wl/AzEvGndOZ9hBSJM/FUlL6JaZHdFOYhH+meknAzEDHw==";
+    aarch64-linux = "sha512-U8qRHdjD42SKMZg2ClCcDF78PdoZOw29xrc/YnV+1SO4l1iYrGlQxkXF/XLbu6zhwQ5oDNrhGOIJmbLuBt4rJQ==";
+    aarch64-darwin = "sha512-zFka8rMnjsT0xLIGQaYJml2AAbDHoSD2zB9/RT9l3LWz17oY5miqO6iG8F9Twhg1IJ6ClKWmPUlv2IxnbH1aog==";
   };
 in
   stdenv.mkDerivation (finalAttrs: {
     pname = "elasticsearch";
-    version = "8.19.26";
+    version = "8.19.27";
 
     __structuredAttrs = true;
     strictDeps = true;
