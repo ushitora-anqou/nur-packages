@@ -45,8 +45,8 @@ in {
     src = fetchurl {
       url = "https://artifacts.elastic.co/downloads/elasticsearch-plugins/${pluginName}/${pluginName}-${version}.zip";
       hash =
-        if version == "8.19.27"
-        then "sha256-K6rgeoa3aLtSy/AtVzLxzCayuy4VildICCXfnR2C6N8="
+        if version == "8.19.26"
+        then "sha256-gjSDVkNUYHHDR3wI1ux8zvIcqUaInEd7QWoSp/GIpSg="
         else throw "unsupported version ${version} for plugin ${pluginName}";
     };
     meta = {
