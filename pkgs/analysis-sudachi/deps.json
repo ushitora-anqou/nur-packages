@@ -513,16 +513,19 @@
    "jar": "sha256-jklbY0Rp1k+4rPo0laBly6zIoP/1XOHjEAe+TBbcV9M=",
    "pom": "sha256-Vptpd+5GA8llwcRsMFj6bpaSkbAWDraWTdCSzYnq3ZQ="
   },
-  "net/bytebuddy#byte-buddy-agent/1.15.11": {
-   "jar": "sha256-MW0sB5XCpNTEdW8ub5NJg3x0MKw04Ed+rYdNBfXMGeU=",
-   "pom": "sha256-tfoTlvFHl7jYCIJ+d0O6il8gO0iJvjLklj1EvV7XWag="
+  "net/bytebuddy#byte-buddy-agent/1.17.7": {
+   "jar": "sha256-qbqIfcolKtYbfVFTKU805vO99LJzawQ3PRNhWmlfwP8=",
+   "pom": "sha256-gU7kLWsBF/S40etrHWLBbbTAtZfYOzrY2qV4HrFF19w="
   },
-  "net/bytebuddy#byte-buddy-parent/1.15.11": {
-   "pom": "sha256-jcUZ16PnkhEqfNhB6vvsTwDbxjPQha3SDEXwq0dspJY="
+  "net/bytebuddy#byte-buddy-parent/1.17.7": {
+   "pom": "sha256-ilfiDczgDaccM+8+GdndhY/p0gQsouK8onhxcA1SaYw="
   },
-  "net/bytebuddy#byte-buddy/1.15.11": {
-   "jar": "sha256-+giZiq4ee9roO94HEsUOhETXHA4MGWuyJHrejUrQ65A=",
-   "pom": "sha256-IFuLJUGWcX6B2tZyu4aacZr8lt8pf5fYEe/+H0NlPa4="
+  "net/bytebuddy#byte-buddy-parent/1.18.12": {
+   "pom": "sha256-GKehRvJO9ejUy2dU66VWxgESfRcFUT16yi5IeYgTu1g="
+  },
+  "net/bytebuddy#byte-buddy/1.18.12": {
+   "jar": "sha256-LtEdpoSo9bCI4CIrqodGHNdX5DOo3EoDZxRXIp2R1fo=",
+   "pom": "sha256-c/Gm3HA8V7MDjU0aX9f8gAiqSiMBnCPw7jZ/4xD9iW8="
   },
   "net/java#jvnet-parent/5": {
    "pom": "sha256-GvaZ+Nndq2f5oNIC+9eRXrA2Klpt/V/8VMr6NGXJywo="
@@ -669,104 +672,109 @@
   "org/eclipse/ee4j#project/1.0.7": {
    "pom": "sha256-IFwDmkLLrjVW776wSkg+s6PPlVC9db+EJg3I8oIY8QU="
   },
-  "org/elasticsearch#elasticsearch-cli/8.19.26": {
-   "jar": "sha256-2G40RuRcswZxoSlc8DOWpjxHoD4u+FSwE/gsRaIo+YQ=",
-   "module": "sha256-QfzjVlGf/SZCJbidWxo+M+jwXbidLMKG0NGIgrAimjU=",
-   "pom": "sha256-DZl6WaaQrwXchXMLS3PYxLsfZeLGFnnQxuY9M1Ovc6Y="
+  "org/elasticsearch#elasticsearch-cli/8.19.27": {
+   "jar": "sha256-2gMuSxt0i63Xp00BrmtdFu0CYUG+khMmyGp5eP3g94Y=",
+   "module": "sha256-HaGgMYUluVKAU2TI/cOFzHs/px3nT7o72gCPNB2teEc=",
+   "pom": "sha256-O6zwZgfeua34j4LXphaRkMH9t0ikrrxbxk7uOpjA2Uo="
   },
-  "org/elasticsearch#elasticsearch-core/8.19.26": {
-   "jar": "sha256-XQMO2aH9peQlSO3QBVuM74c8R/EqSNj5nO9E/wZU8bY=",
-   "module": "sha256-/Ofez9V6qLiyfJL6mdXXaMc/Vz4TJDdw0NaY2Sakc+k=",
-   "pom": "sha256-ff11G8o7fIHiicOcbg9DSLUjN149yKb6vKdo54OFw/c="
+  "org/elasticsearch#elasticsearch-core/8.19.27": {
+   "jar": "sha256-Q9nBIWVxveNrJ7BWqurdeyaczcHfakz1B13ylor9AAE=",
+   "module": "sha256-4k+gzxFg/LoGC8BDBNd8fOnLWn9aHGCAVN1CgCdIhtw=",
+   "pom": "sha256-yWWgD0ccjLrI76SG5pDL8NTDE0PzaioCKexbxXW6Qzc="
   },
-  "org/elasticsearch#elasticsearch-entitlement-bridge/8.19.26": {
-   "jar": "sha256-+HTEzqK5+ZyJHRXJyGOl0j/WQ9mg4Sh+/wJWNxr8+Dw=",
-   "module": "sha256-lA+uu2jm4LkAmK9ZGkSXOMAVX3ynASj6+NDGqKfaBsI=",
-   "pom": "sha256-DGfe1bsINkxTFnDnSSWujNwRig6dfNw2to8pJlLkqX0="
+  "org/elasticsearch#elasticsearch-entitlement-bridge/8.19.27": {
+   "jar": "sha256-AYOZgZDhiCqFNy6lew14u59vJpK/NlS7F/waFs+DR6s=",
+   "module": "sha256-I/2AvNVKawqJKY+sPGG0EGWhy9twwCjwiy6fovv4GxE=",
+   "pom": "sha256-8lmY2ovV4MxyxQ4kPwdD6BoFG1A9duxQk0wN8aSjrJg="
   },
-  "org/elasticsearch#elasticsearch-entitlement/8.19.26": {
-   "jar": "sha256-9EF4hN5sVwlMZRjX6SZzIaN4y1f22ataVzFqvA0z1H4=",
-   "module": "sha256-WKpXi7yRJwcqNeLiZh2luyiCMRxsByLUaTskTUsDZwA=",
-   "pom": "sha256-7ZTzmqXwoUonhlZaDPkPHny4oAeuyuu4FWFHqPr763w="
+  "org/elasticsearch#elasticsearch-entitlement/8.19.27": {
+   "jar": "sha256-Ozudnbpbz6qshA1h6tYRSJTBX/m81K2ISMRKq2bRC4I=",
+   "module": "sha256-nL0F07lmUKxa3uEaO4TKyiN9ltFBulDfH01TmB5VH70=",
+   "pom": "sha256-rkXKzM9a9z381anoi1Y0tHB1ZULbsVFppYqOKsnjeKk="
   },
-  "org/elasticsearch#elasticsearch-geo/8.19.26": {
-   "jar": "sha256-LBcXcC19HGEtib7wLv7LjgnUeZeWlrU5dP9RT3caDe8=",
-   "module": "sha256-AmXvNJU9V35IYb5mzriTP/anpDaqCRI0k7hIS9sQWbk=",
-   "pom": "sha256-rQV8ZRdRyQXUtBgsadt8LY70G+twdj0MZbib7XFHfeE="
+  "org/elasticsearch#elasticsearch-geo/8.19.27": {
+   "jar": "sha256-MxhbzsZ8V4SodIxajRsNdMkdRUWPet/9fhtyaEtIpoY=",
+   "module": "sha256-gbu1sG/TP62jbZ9PpIEj8hLjgOT0ePvo6y390HhHl2U=",
+   "pom": "sha256-9CfZR1tTeTGPnCOJNHrvrQZC0dcXxlpzgoK/dSE4IhA="
   },
-  "org/elasticsearch#elasticsearch-grok/8.19.26": {
-   "jar": "sha256-oeoldqkspKDbnaZUCnO2qOkBjaiexzMvWAF2X/N2zM0=",
-   "module": "sha256-b/9SXP8GHywAs0lJfJEoWidXjHuZcKANaMkAnhypS9Y=",
-   "pom": "sha256-XdAEClA4b54beKe90ocbhX+yO9bO+bQPNWjxFiLfVjU="
+  "org/elasticsearch#elasticsearch-grok/8.19.27": {
+   "jar": "sha256-3htoXtZ4GxW0jy6B8jTr9qgTQpNpY0NB7sKCggVLXHA=",
+   "module": "sha256-GjoTQPt2AUurwLEZFzEeSmF0BTLM0YavJQ8jIUz4Clc=",
+   "pom": "sha256-S1qNHyBHG5bSoA7QBNuvCF3tyZDWQPlxifADkthd3ok="
   },
-  "org/elasticsearch#elasticsearch-logging/8.19.26": {
-   "jar": "sha256-dvT4BpUAjc3iPz1A7dK3KGmCQcjVymdvmT/+kEwPtak=",
-   "module": "sha256-2ScciJf1Cq4FL0fkwJ5zMJjUL5FktQvRuXByhduXy1A=",
-   "pom": "sha256-zE1NQ+RfaMjepz/Lh1KyqiM/gpsIyTFLvIYQaGRK/7k="
+  "org/elasticsearch#elasticsearch-logging/8.19.27": {
+   "jar": "sha256-S32+XJD70BjYo8Qdf8c67GcakuSeP8K2WWXDx4YiX2Y=",
+   "module": "sha256-39H3krZsrUEdAMbzb0DlCtj3FnpgtrBTMwHUqsvsZ0w=",
+   "pom": "sha256-YFTxJjDelR1DJDbeY3vjrnCEOdNkCHaRNzW9WUJBFGk="
   },
-  "org/elasticsearch#elasticsearch-lz4/8.19.26": {
-   "jar": "sha256-eqg4fk6cHLcPmINxqTOWEabzSLWMdvX7mDbD5dqG+iA=",
-   "module": "sha256-6bCwitgpvScCpZqsg2L73IKzHd1AUzUINSq2zIJFHFM=",
-   "pom": "sha256-A5ThaNorHRdiPFeusp4N2A1AsYPXQzjsHEVssn5qWU4="
+  "org/elasticsearch#elasticsearch-lz4/8.19.27": {
+   "jar": "sha256-s/Ncku1vLzuWNqo/dEQbPT8Is7qnWcqP6OcpGonnifo=",
+   "module": "sha256-yreju5PbUWkHpuZoS3vmn50bp2SPAeDb37RmL/qnN6I=",
+   "pom": "sha256-pg7OStseHhJPDMt48glscO/fn0lvzlJT3aLKYckSHBw="
   },
-  "org/elasticsearch#elasticsearch-native/8.19.26": {
-   "jar": "sha256-rq/u4aZ6gtmU1kvEj7CCsY3kSQb+0H/oyzcOUTWItvo=",
-   "module": "sha256-v6MwZ0NN9omtIJ02kT3CnljQDUpo+d3n52hfl1KT5Hc=",
-   "pom": "sha256-GEJ8TDOOdfzF4BmwnW83JREW7bS2mv23HYgzJ3dODMw="
+  "org/elasticsearch#elasticsearch-native/8.19.27": {
+   "jar": "sha256-/2ToVBnXvT/8wtovCPS4hhhvoe+Te43R6zOwPMbpEHY=",
+   "module": "sha256-PCA7LTsAHGGlQLx5WxOJwfCqI7L7VZSNcJfRSiTSOBA=",
+   "pom": "sha256-6Rsqcp6vm2cjnGqVtuaChpQWbdyhP8PAnp6PuizV/j0="
   },
-  "org/elasticsearch#elasticsearch-simdvec/8.19.26": {
-   "jar": "sha256-NNLzpqLAEAVan1e0rqRgn+s5KLVGihAnyD0N8qXzS+k=",
-   "module": "sha256-iIC+XwYVloboWOSJipkZH0azC2c4vBoYOiF4Wl9ACzs=",
-   "pom": "sha256-kWgD/umKP2mWvW26f57wKCnNPd141KScVtiXYLTvHOw="
+  "org/elasticsearch#elasticsearch-simdvec/8.19.27": {
+   "jar": "sha256-e+miwYnXbdY/VAaqT+lpRg+vjiTBJI7qh52kFQpZwjs=",
+   "module": "sha256-CVDVVmGaBOJfcPgM4xG+6WC3jPr14nQMnd7ZuSwE5Tk=",
+   "pom": "sha256-oXqYvgXAXGWIQWdQaVzIS4izNH+W7ZYVeLuMIV4/Sqg="
   },
-  "org/elasticsearch#elasticsearch-ssl-config/8.19.26": {
-   "jar": "sha256-3PkZnHFMfugzPuSAjuQAAtQAdPjGnFzy9SA4wQ5zI5E=",
-   "module": "sha256-peb9/7Wz35TcXW0KGmhuIyoNcIoF/gGWP3tcK4+CEPY=",
-   "pom": "sha256-HVkxlmHPqWgcfa4nZRBpkrC0dczAhP1drmAIVUbUuJQ="
+  "org/elasticsearch#elasticsearch-ssl-config/8.19.27": {
+   "jar": "sha256-Yl0T51q0LsvKfBxHSOj+pdz9JlYO2quuS1zYaiVpckg=",
+   "module": "sha256-l0pd0a74piDDyrSckc4N3R1pD2T8tph4MZMnZHdYx+M=",
+   "pom": "sha256-VHLyu7rZBA7I8MQ6UkODofEHKyIf7soH5EgMORTlNH8="
   },
-  "org/elasticsearch#elasticsearch-tdigest/8.19.26": {
-   "jar": "sha256-0JBa31M1UUnG/p8IEdw3Jql6NKXVMkz1y/1XkqIq62w=",
-   "module": "sha256-RAFLGqd6dW/TljmdjiVOkb3qyFG3G6Eyn5qxZfCv+Oo=",
-   "pom": "sha256-Ln+UVkHhMZi9SL3rgLHhRFoSRYDeZ9p+xHeQsl2BN94="
+  "org/elasticsearch#elasticsearch-tdigest/8.19.27": {
+   "jar": "sha256-Q1PW1/VS9xc055yzmlwHIfrEzScPGJIyzCx9nYi7GEU=",
+   "module": "sha256-e3OhxOnYuWBF7NQ5tVQLhUUiem/RE1xRfixcUjOXGTY=",
+   "pom": "sha256-kH8nA9K1A9t/qHRc4vNYI6eWsnCOpP2dsfkobqZs8zc="
   },
-  "org/elasticsearch#elasticsearch-x-content/8.19.26": {
-   "jar": "sha256-wJgEMLG/XnIKXyP+ZgLQJbcj1glhDdMWNdvyiPkMkXs=",
-   "module": "sha256-Va8MxZi66ICASxL4XpJkGEWevh4nWbdVQG/608NJIFg=",
-   "pom": "sha256-ccLla2UuVXlOdIsiXcW5IEgHMCQHHHOPWm4TBkPH7iQ="
+  "org/elasticsearch#elasticsearch-x-content/8.19.27": {
+   "jar": "sha256-aaA9OCoCXj0npHZocOrfjWgRtQ7HayPqR269uBEW41w=",
+   "module": "sha256-Bvi4f0KZ6eegemOun204KPQTzOF+B+PptYEGJwzYSUA=",
+   "pom": "sha256-DTWZPHa94YiyJ2OVlMOxirzadk/FMjWR8fcJaaocUEc="
   },
-  "org/elasticsearch#elasticsearch/8.19.26": {
-   "jar": "sha256-7n7nWLZUajgKy1/piZxtKPBS7g9g3dQrnK4J+AmdWWw=",
-   "module": "sha256-d2Q0sgyFRVUnmzOJaMAMCRmDHQ612WsG1MPCD+shAU8=",
-   "pom": "sha256-Jehv9EBFnhfdCo6ElNlr+/mfipNyL3zDC4TVGzW/7cI="
+  "org/elasticsearch#elasticsearch/8.19.27": {
+   "jar": "sha256-xuHm89+2N2+QCjelcp8TbCZ1OuRdMCv3nDCko9GVuPo=",
+   "module": "sha256-JWxnjBLtx7A8xG+chzT9Sq2V3U/lj3QKpMv+LkSnpfo=",
+   "pom": "sha256-uqcrGY9ufNV2A0XCg11W6PrsrAvH9fYxF+FImiA9V8A="
   },
   "org/elasticsearch#mocksocket/1.2": {
    "jar": "sha256-Yw8nqixtKSl5Vwf3wGr4iq2fbWvZuJUDr69+djIcXGE=",
    "pom": "sha256-7uDZwFNQykyw78EeUleelCc7ud4655ywcjQY2UXV+tY="
   },
-  "org/elasticsearch/client#elasticsearch-rest-client/8.19.26": {
-   "jar": "sha256-gz92A5/z3qWSly76c6BDZ/Vc/2RFPd73dOMSCQQiSt4=",
-   "module": "sha256-IlDZKDGr8BEm9wzD+b8pJGbjiyEs8Te5E8oa8XV9Dr0=",
-   "pom": "sha256-CAkVQ+Re5T3Ub7nKBgOvh5l72lJzwNk399a/6Ko8CoU="
+  "org/elasticsearch/client#elasticsearch-rest-client/8.19.27": {
+   "jar": "sha256-+MNGPQ0fNwEprbLKFAw4VQ6QKvBT4ERH5ZJuK4D8muA=",
+   "module": "sha256-uX80ZYQPvZ/5Ge1s4Mko+Hk12ihXabymEK11SdI7krk=",
+   "pom": "sha256-yB7mA3/TSHTwMGiWFcg8Sc3xcnMnyd+k8GrAMbvfgXk="
   },
-  "org/elasticsearch/plugin#elasticsearch-plugin-analysis-api/8.19.26": {
-   "jar": "sha256-wXG0NzWrIhRUuCZc/xG5IGHlKqg2223D9Kk/K5E3GHU=",
-   "module": "sha256-kni8Xz3YStZE9UH0EdJ0yS2nLVhPceJj27TQESx+UMY=",
-   "pom": "sha256-RVTUg+df6p4MTJbQWk3JLNlkDU/HJelxMYCat63h9j0="
+  "org/elasticsearch/plugin#elasticsearch-plugin-analysis-api/8.19.27": {
+   "jar": "sha256-06EM+OqX8X//4hsjEG9q3hijC+htAl5uz0CtG37tpKc=",
+   "module": "sha256-0f0zFxwusShgTD0FoELFe9EeUoqCzPaHGkm0zS49EqU=",
+   "pom": "sha256-5niuAGtZPm3MCQul1szSJ9t3Qnk6zXcD0gPxwr+VtSw="
   },
-  "org/elasticsearch/plugin#elasticsearch-plugin-api/8.19.26": {
-   "jar": "sha256-BS/ChIJesXq5+qtjsj7bANc+0iHfmgBI8tBbjSgCcaA=",
-   "module": "sha256-zYpHYc4ZW4wcYv8yd2PtLtmxEec7CyMGibiWCUnstJk=",
-   "pom": "sha256-2bF2EpvY+phH/8r/8kJ3ge6/UrSZEvQ1b9WqGJOd1nI="
+  "org/elasticsearch/plugin#elasticsearch-plugin-api/8.19.27": {
+   "jar": "sha256-q9IYETwDCPXIsAoXnSXDyofO9FeX1fav/js9xMY8DeQ=",
+   "module": "sha256-Tfuef9zlOi0G248GSLdnXqByJHr+e6LQIhW1NWiP3IU=",
+   "pom": "sha256-XnKQi8g+93F50pBhc50/OsBXD/Hkc3aNSSqeWj8BCHI="
   },
-  "org/elasticsearch/plugin#transport-netty4/8.19.26": {
-   "jar": "sha256-0H6Jz1URr+uKg1hrHComYYRB2jum4eKYiWpRbHpO72A=",
-   "module": "sha256-LQcCc4qqZfuUB/4y18i0ATdZvQ4nTYEV9Wz8FfJTrPY=",
-   "pom": "sha256-NSNhPAAR07dXbN+duJ8mzN009EbhjFEhqOG8n98zySg="
+  "org/elasticsearch/plugin#transport-netty4/8.19.27": {
+   "jar": "sha256-8TPv2Grr4pFhKxzUFK0kE/tstKUl1/sB3yP6Xmbu9l0=",
+   "module": "sha256-f8ai+GYGG+IXG3ugoGkX3KX+pKq3h8asM8KHi1jBmNU=",
+   "pom": "sha256-Fm0YpjPahOZbNOrqOpau0Rsae6374Lu2i+ovSe7XKFQ="
   },
-  "org/elasticsearch/test#framework/8.19.26": {
-   "jar": "sha256-5RcKkq0aPnHmb9fzrdlwDdVmmiRdqEoR/til02RrFCk=",
-   "module": "sha256-ogDoWTOAk72miMHEQ+Yrd77FZU036tIHynw2DUtYRSg=",
-   "pom": "sha256-PO+8CShz6RI3qhEWSvZHUg4U3OsZMplkZVVatHCJBWk="
+  "org/elasticsearch/test#framework/8.19.27": {
+   "jar": "sha256-5WTesodtGBWRnZ/2bxRAx9h+nM8soirVD4McH4FjnFc=",
+   "module": "sha256-oOfUYBSTurtJah9Ao8CWKb+jgsrVS0KWMzCW+XNixhw=",
+   "pom": "sha256-z2+YNwFHvZZM2q3Zv5noqMGZU8lrw/zsn2Mt6dKfZdg="
+  },
+  "org/elasticsearch/test#vintage-randomized-runner/8.19.27": {
+   "jar": "sha256-3UM/962oc2kFXVZZ7NSmpLCEnnWtcYzCxYHdU2W9kAA=",
+   "module": "sha256-bAaWAVrWUGOSDES3T52TSdBnfUBsgzaMST1J07ACIm4=",
+   "pom": "sha256-5eAFQ4tZswiDthfLQLFPsuif6/0sZPYsTJRjLDMQZ+k="
   },
   "org/glassfish#javax.json/1.1.4": {
    "jar": "sha256-F/3rfiI3Wn+0C7BVEwb23PK1dDB4Zorc32xkLJqeyVU=",
@@ -945,16 +953,60 @@
    "module": "sha256-6Vkoj94bGwUNm8CC/HhniRKNpdKFMJFGj8pQQQS99AA=",
    "pom": "sha256-16CKmbJQLwu2jNTh+YTwv2kySqogi9D3M2bAP8NUikI="
   },
+  "org/junit#junit-bom/6.1.3": {
+   "module": "sha256-n11X2tz6B/ezjvz7IrBS7OGIkiod92tamORKHfencBs=",
+   "pom": "sha256-qQAAQ2EKPpDIUud5prGo63JKnzEs9ffd1XhisBDGXcg="
+  },
+  "org/junit/jupiter#junit-jupiter-api/6.1.3": {
+   "jar": "sha256-VV1s8g+hcQiE3QG4bMV4U5e6c+Ia2i1LeE9fGhTcr8Q=",
+   "module": "sha256-rZkJwfqIpXmyghoJGhlsRahLzQ9PxzV5kP3HPTgByKU=",
+   "pom": "sha256-qdY0faAym/EY6YeGF+ULVTfrnsPF/NCIUmUHE4MtGsE="
+  },
+  "org/junit/jupiter#junit-jupiter-engine/6.1.3": {
+   "jar": "sha256-QUVZ54u/o72y6rAJrDqx4iNprDERfCcKC9Zm2hFcXGw=",
+   "module": "sha256-Ymop8obDbQ9vNkCWRDceEqP+K/y7iB4T+CZayd6Wu3c=",
+   "pom": "sha256-BR/GXZfBXnzWRoMTaK+K/sWQsAjIBNKTr/EUx0oeJTA="
+  },
+  "org/junit/jupiter#junit-jupiter-params/6.1.3": {
+   "jar": "sha256-BcUc7bosBql3Bwc5HgBs7oJYdpN96lgLlKJlzhRdSTk=",
+   "module": "sha256-nsd5X0rrklePtNQ7anPDJP/yFsqXHzkQM1BziCx4oWc=",
+   "pom": "sha256-EPfoW1zlMBTJRrFMdQsJCXvtGJLsryzqBdEqq26Gd9I="
+  },
+  "org/junit/jupiter#junit-jupiter/6.1.3": {
+   "jar": "sha256-awoUB1x0Ih3lMEfjY4YLfRn86AK+vBUt8sNcQInGw3k=",
+   "module": "sha256-ynt91FCNV6ncEFECqpP7W8lgsglWAVNLkxH5Uf+zmXk=",
+   "pom": "sha256-6//7QYYasczJid4snC0Rkk5d3e0nKLBT9fL93IQJwOE="
+  },
+  "org/junit/platform#junit-platform-commons/6.1.3": {
+   "jar": "sha256-pHdK6SPBCVRANK6ufHYs8Bf7zdE0JAO6kOCSGYS2CMM=",
+   "module": "sha256-pvEhhhY0G1mfaqApo3aMb5VqsdMhbtclDkvl15rfzn0=",
+   "pom": "sha256-paOhrslhE7HpU1RcPYxRF/8CIMVvcpPG//fTWxzTfBQ="
+  },
+  "org/junit/platform#junit-platform-engine/6.1.3": {
+   "jar": "sha256-Ia1606Nb7aFjh5eTF74YM6cqcdgS+aZu5LmnuvtWM0w=",
+   "module": "sha256-cPUCCttMkVdQJUmagEsmbo/C0Ceqbnj+v6NyvjqIzvU=",
+   "pom": "sha256-UZTa0l2HiYVkaknfcb2YXo0t1Ma2dlcXCTrIoxvbMuQ="
+  },
+  "org/junit/platform#junit-platform-launcher/6.1.3": {
+   "jar": "sha256-HexksfwLfEehEwKqW0032BYMBBs5bicGdwnOd1YBp7Y=",
+   "module": "sha256-YtIZijp3nFQxa76DnlFiOzpr0RHmctWG3Zo7uyIlaeY=",
+   "pom": "sha256-La87Q2C6ngc0QhDM8ptr6XA9Crxm3kEh9l2QEZ/plso="
+  },
+  "org/junit/vintage#junit-vintage-engine/6.1.3": {
+   "jar": "sha256-N6HmredcCcU4XCgwt82iHEsfJKXzbtfNc5e8QPfccbw=",
+   "module": "sha256-z6zdddIWl9NekxZ3/HQ5tAh5wRitQHJ4BjePN3DDg+s=",
+   "pom": "sha256-HhYnUnO8W77iokj1Y/l31BdyA6FiSnmSy4Qq8NgAB4s="
+  },
   "org/mockito#mockito-bom/4.11.0": {
    "pom": "sha256-2FMadGyYj39o7V8YjN6pRQBq6pk+xd+eUk4NJ9YUkdo="
   },
-  "org/mockito#mockito-core/5.15.2": {
-   "jar": "sha256-v0i3Ny2UkdXsiuu0zdGH0VZjkxWZwPvnQQFmzg4eWP8=",
-   "pom": "sha256-/tgS0qLznJhHSyoUxjxl+PRxeDtggtyGfAwbYFPGlIA="
+  "org/mockito#mockito-core/5.23.0": {
+   "jar": "sha256-rilb69XRH6uXqyl4Fdx2FxiLhgA8vOPf1cDVw6bMSgw=",
+   "pom": "sha256-wC4pALknetv+EnVtfQuUcua55Zcq4fKNGaQaplE3d+M="
   },
-  "org/mockito#mockito-subclass/5.15.2": {
-   "jar": "sha256-vzMvZY1UN0RlJZEUSdo0dL4XAFNzW/hwrCyq6v/C/TQ=",
-   "pom": "sha256-c51PRMLqhj2hu3C3IwcVW8HkDb5sFHck+tCraFePrGw="
+  "org/mockito#mockito-subclass/5.23.0": {
+   "jar": "sha256-7X2v2Cndtl0+kRK4OecFBIbCe49ylel5ignIPW1GRbQ=",
+   "pom": "sha256-+aNmjdhh8yfg6Zrb2SsWLqbVrr1MYJTVAZZr0QKcepo="
   },
   "org/objenesis#objenesis-parent/3.3": {
    "pom": "sha256-MFw4SqLx4cf+U6ltpBw+w1JDuX1CjSSo93mBjMEL5P8="
@@ -962,6 +1014,11 @@
   "org/objenesis#objenesis/3.3": {
    "jar": "sha256-At/QsEOaVZHjW3CO0vVHTrCUj1Or90Y36Vm45O9pv+s=",
    "pom": "sha256-ugxA2iZpoEi24k73BmpHHw+8v8xQnmo+hWyk3fphStM="
+  },
+  "org/opentest4j#opentest4j/1.3.0": {
+   "jar": "sha256-SOLfY2yrZWPO1k3N/4q7I1VifLI27wvzdZhoLd90Lxs=",
+   "module": "sha256-SL8dbItdyU90ZSvReQD2VN63FDUCSM9ej8onuQkMjg0=",
+   "pom": "sha256-m/fP/EEPPoNywlIleN+cpW2dQ72TfjCUhwbCMqlDs1U="
   },
   "org/osgi#org.osgi.annotation.bundle/2.0.0": {
    "jar": "sha256-uclUbsW+PrwuhbpJGRUK121kWUgFKC/IlRM6R9Jkp64=",
