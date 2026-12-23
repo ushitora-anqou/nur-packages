@@ -18,6 +18,7 @@ jobs:
       - name: Run update scripts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USE_BWRAP: "0"
         run: make update
       - uses: stefanzweifel/git-auto-commit-action@v7
         if: ${{ !cancelled() }}
