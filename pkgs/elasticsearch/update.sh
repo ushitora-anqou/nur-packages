@@ -1,5 +1,5 @@
 #!/usr/bin/env nix-shell
-#!nix-shell -i bash -p coreutils curl gnused jq xxd
+#!nix-shell -i bash -p coreutils curl gnused jq xxd nix
 
 # Update `elasticsearch` and the Elasticsearch plugins to the latest 8.x release.
 # The tarball hashes come from the `.sha512` files Elastic publishes; plugin
@@ -26,6 +26,20 @@ if [[ "$oldVersion" == "$newVersion" ]]; then
   echo "elasticsearch is up to date: $oldVersion"
   exit 0
 fi
+
+if ! curl -sfIL -o /dev/null \
+  "https://repo.maven.apache.org/maven2/org/elasticsearch/elasticsearch/$newVersion/elasticsearch-$newVersion.pom"; then
+  echo "elasticsearch $newVersion is not on Maven Central yet; skipping update" >&2
+  exit 0
+fi
+
+backupDir=$(mktemp -d)
+restore() {
+  cp "$backupDir/package.nix" "$backupDir/plugins.nix" .
+}
+trap 'rm -rf "$backupDir"' EXIT
+trap restore ERR
+cp "$pkgFile" "$pluginsFile" "$backupDir/"
 
 sri() {
   curl -sfL "$1.sha512" | cut -d' ' -f1 | xxd -r -p | base64 -w0 | sed 's/^/sha512-/'
@@ -57,3 +71,6 @@ for plugin in analysis-icu; do
 done
 
 sed -i "s|\"$oldVersion\"|\"$newVersion\"|" "$pkgFile" "$pluginsFile"
+
+depsScript=$(nix-build --no-out-link ../../default.nix -A elasticsearchPlugins.analysis-sudachi.mitmCache.updateScript)
+"$depsScript"
