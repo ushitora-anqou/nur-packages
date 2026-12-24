@@ -49,8 +49,7 @@ jobs:
           git add -A
           git commit --no-verify --signoff -m "update pkgs"
           git push --force origin "$branch"
-          body="Automated package update.
-          $(sed 's/^::group::/## /; s/^::endgroup:://' /tmp/update.log | tail -c 60000)"
+          body="Automated package update."
           title="Update pkgs"
           if [ "$(gh pr view "$branch" --json state --jq '.state')" = "OPEN" ]; then
             gh pr edit "$branch" --title "$title" --body "$body"
