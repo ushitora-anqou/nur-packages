@@ -12,7 +12,7 @@ pkgFile=package.nix
 pluginsFile=plugins.nix
 
 oldVersion=$(sed -n 's/^ *version = "\(.*\)";$/\1/p' "$pkgFile")
-newVersion=$(curl -sfL \
+newVersion=$(curl -sfL ${GITHUB_TOKEN:+-H "Authorization: Bearer $GITHUB_TOKEN"} \
   "https://api.github.com/repos/elastic/elasticsearch/releases?per_page=100" |
   jq -r '.[] | select(.prerelease | not) | .tag_name | ltrimstr("v") | select(startswith("8."))' |
   sort -V | tail -n1)
