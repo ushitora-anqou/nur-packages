@@ -5,7 +5,7 @@
   dict-type ? "core",
 }: let
   pname = "sudachidict";
-  version = "20261015";
+  version = "null";
 
   srcs = {
     core = fetchzip {
