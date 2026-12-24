@@ -28,7 +28,7 @@ jobs:
         id: update
         continue-on-error: true
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          #GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USE_BWRAP: "0"
         run: make update 2>&1
       - name: Create pull request
