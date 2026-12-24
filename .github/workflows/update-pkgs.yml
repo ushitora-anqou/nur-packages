@@ -30,7 +30,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USE_BWRAP: "0"
-        run: make update 2>&1 | tee /tmp/update.log
+        run: make update 2>&1
       - name: Create pull request
         if: ${{ !cancelled() }}
         env:
@@ -49,8 +49,7 @@ jobs:
           git add -A
           git commit --no-verify --signoff -m "update pkgs"
           git push --force origin "$branch"
-          body="Automated package update.
-          $(sed 's/^::group::/## /; s/^::endgroup:://' /tmp/update.log | tail -c 60000)"
+          body="Automated package update."
           title="Update pkgs"
           if [ "$(gh pr view "$branch" --json state --jq '.state')" = "OPEN" ]; then
             gh pr edit "$branch" --title "$title" --body "$body"
