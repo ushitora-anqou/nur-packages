@@ -3,6 +3,15 @@ on:
   schedule:
     - cron: "34 6 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update-pkgs
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -16,22 +25,40 @@ jobs:
           extra_nix_config: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
       - name: Run update scripts
+        id: update
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USE_BWRAP: "0"
-        run: make update
-      - uses: stefanzweifel/git-auto-commit-action@v7
+        run: make update 2>&1 | tee /tmp/update.log
+      - name: Create pull request
         if: ${{ !cancelled() }}
-        with:
-          commit_message: "update pkgs"
-          branch: main
-          commit_options: "--no-verify --signoff"
-          # The default author (github.actor) is a bare username, which git
-          # rejects unless it matches an existing author; author the commit as
-          # the github-actions bot instead.
-          commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eux -o pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "nothing to update"
+            exit 0
+          fi
+          branch=ci-workflow-update-pkgs
+          base=$(git branch --show-current)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add -A
+          git commit --no-verify --signoff -m "update pkgs"
+          git push --force origin "$branch"
+          body="Automated package update.
+          $(sed 's/^::group::/## /; s/^::endgroup:://' /tmp/update.log | tail -c 60000)"
+          title="Update pkgs"
+          if [ "$(gh pr view "$branch" --json state --jq '.state')" = "OPEN" ]; then
+            gh pr edit "$branch" --title "$title" --body "$body"
+          else
+            gh pr create --base "$base" --head "$branch" --title "$title" --body "$body"
+          fi
       - name: Notify Discord on failure
-        if: failure()
+        if: ${{ failure() || steps.update.outcome == 'failure' }}
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -42,3 +69,8 @@ jobs:
           fi
           payload="$(jq -n --arg content "NUR package update failed: ${RUN_URL}" '{content: $content}')"
           curl -fsS -X POST "$DISCORD_WEBHOOK_URL" -H 'Content-Type: application/json' -d "$payload"
+      - name: Fail job if updates failed
+        if: ${{ steps.update.outcome == 'failure' }}
+        run: |
+          echo "Some updates failed; see the log above."
+          exit 1
