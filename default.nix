@@ -23,6 +23,10 @@
   karukan = pkgs.callPackage ./pkgs/karukan {};
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
   sudachidict = pkgs.callPackage ./pkgs/sudachidict {};
+  # Not callPackage: it overrides the same-named nixpkgs package, and callPackage
+  # would inject the overlayed pkgs (where "wordcraft" is this very attribute),
+  # which recurses under overlay.nix.
+  wordcraft = import ./pkgs/wordcraft {inherit pkgs;};
 
   inherit (pkgs.callPackage ./pkgs/k3s {}) k3s_1_37;
 
