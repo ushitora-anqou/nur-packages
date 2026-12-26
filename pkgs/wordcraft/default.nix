@@ -13,4 +13,5 @@ pkgs.wordcraft.overrideAttrs (old: {
   patches =
     (old.patches or [])
     ++ [./fontconfig-dirs.patch];
+  passthru = removeAttrs (old.passthru or {}) ["updateScript"];
 })
