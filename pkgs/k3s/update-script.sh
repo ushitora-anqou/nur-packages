@@ -50,7 +50,7 @@ CONTAINERD_SHA256=$(nix-prefetch-url --quiet --unpack \
 # Every chart referenced by a HelmChart manifest must be embedded as a static
 # file, otherwise its helm-install job fails with a 404. Discovery mirrors
 # k3s's own scripts/download.
-CHART_FILES=( $(grep -rlF HelmChart "${K3S_STORE_PATH}/manifests/" | xargs yq eval --no-doc .spec.chart | xargs -n1 basename) )
+CHART_FILES=( $(grep -rlF HelmChart "${K3S_STORE_PATH}/manifests/" | LC_ALL=C sort | xargs yq eval --no-doc .spec.chart | xargs -n1 basename) )
 
 if [[ "${#CHART_FILES[@]}" == "0" ]]; then
     echo "No HelmChart manifests found in ${K3S_STORE_PATH}/manifests"
