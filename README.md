@@ -25,3 +25,7 @@ The following files are forked from external sources:
   - https://github.com/NixOS/nixpkgs/blob/27748b90c0047314fd8dd831b553d6c313ac44ea/pkgs/servers/search/elasticsearch/plugins.nix
 - `pkgs/sudachidict`
   - https://github.com/NixOS/nixpkgs/tree/27748b90c0047314fd8dd831b553d6c313ac44ea/pkgs/by-name/su/sudachidict
+- `pkgs/wordcraft`
+  - nixpkgs: https://github.com/NixOS/nixpkgs/blob/a70507a5bf7d2cf17e49402ec3da4471a4d2867d/pkgs/by-name/wo/wordcraft/package.nix
+  - patch: https://github.com/storytold/effectcraft/blob/4d57c38aa7eb10e184dc8c2d9525de24b168fdca/crates/text/src/font_dirs.rs
+  - https://github.com/storytold/wordcraft/issues/2499
