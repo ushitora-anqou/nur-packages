@@ -25,3 +25,8 @@ The following files are forked from external sources:
   - https://github.com/NixOS/nixpkgs/blob/27748b90c0047314fd8dd831b553d6c313ac44ea/pkgs/servers/search/elasticsearch/plugins.nix
 - `pkgs/sudachidict`
   - https://github.com/NixOS/nixpkgs/tree/27748b90c0047314fd8dd831b553d6c313ac44ea/pkgs/by-name/su/sudachidict
+- `pkgs/mastodon`
+  - `package.nix`: https://github.com/NixOS/nixpkgs/blob/91b1927140d224c4979590510998f3f2b144ba91/pkgs/by-name/ma/mastodon/package.nix
+  - `gemset.nix`, `missing-hashes.json` (and `yarn-4.14-support.patch`, the basis of `yarn-4.19-support.patch`): https://github.com/NixOS/nixpkgs/tree/30af2c2b67ac2778fc61195aa735fc5cc2e15ce0/pkgs/by-name/ma/mastodon
+- `pkgs/sidekiq-prometheus-exporter`
+  - `config.ru`: https://github.com/strech/sidekiq-prometheus-exporter/blob/v0.5.0/docker/config.ru
