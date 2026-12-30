@@ -21,6 +21,7 @@
   grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
   mastodon = pkgs.callPackage ./pkgs/mastodon/package.nix {};
+  paseo = pkgs.callPackage ./pkgs/paseo/package.nix {};
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
   sidekiq-prometheus-exporter = pkgs.callPackage ./pkgs/sidekiq-prometheus-exporter/package.nix {};
   sudachidict = pkgs.callPackage ./pkgs/sudachidict {};
