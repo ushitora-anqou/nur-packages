@@ -18,7 +18,6 @@
 
   aqua = pkgs.callPackage ./pkgs/aqua {};
   claude-auto-retry = pkgs.callPackage ./pkgs/claude-auto-retry {};
-  command-code = pkgs.callPackage ./pkgs/command-code {};
   grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
