@@ -20,7 +20,9 @@
   claude-auto-retry = pkgs.callPackage ./pkgs/claude-auto-retry {};
   grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
+  mastodon = pkgs.callPackage ./pkgs/mastodon/package.nix {};
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
+  sidekiq-prometheus-exporter = pkgs.callPackage ./pkgs/sidekiq-prometheus-exporter/package.nix {};
   sudachidict = pkgs.callPackage ./pkgs/sudachidict {};
 
   inherit (pkgs.callPackage ./pkgs/k3s {}) k3s_1_37;
@@ -32,10 +34,4 @@
       analysis-sudachi = pkgs.callPackage ./pkgs/analysis-sudachi {inherit elasticsearch;};
     }
   );
-
-  # Overrides the same-named nixpkgs package (like elasticsearch above). The
-  # arguments come from the pre-overlay pkgs, and neither package.nix nor
-  # source.nix takes pkgs itself, so this does not recurse under overlay.nix.
-  mastodon = pkgs.callPackage ./pkgs/mastodon/package.nix {};
-  sidekiq-prometheus-exporter = pkgs.callPackage ./pkgs/sidekiq-prometheus-exporter/package.nix {};
 }
