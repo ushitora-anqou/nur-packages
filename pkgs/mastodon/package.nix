@@ -1,12 +1,13 @@
 # Mastodon built from the ushitora-anqou/mastodon fork (see source.nix for the
 # pinned tag and the patches).
 #
-# package.nix is taken from nixpkgs 26.11 (pkgs/by-name/ma/mastodon/package.nix)
-# with these changes:
+# package.nix is taken from nixpkgs (pkgs/by-name/ma/mastodon/package.nix) with
+# these changes:
 # - `nixosTests` and `passthru` are dropped: the version is pinned by hand and
 #   the package has no update script on purpose
-# - 4.5.11 still ships a service worker (public/packs/sw.js), so its gzip
-#   variant is created again to keep the public/sw.js.gz symlink valid
+# - the sw.js gzip step is kept: this release still ships a service worker
+#   (public/packs/sw.js), so its gzip variant is created to keep the
+#   public/sw.js.gz symlink valid
 {
   lib,
   stdenv,
@@ -96,8 +97,8 @@ in
         find public/assets -type f -regextype posix-extended -iregex '.*\.(css|html|js|json|svg)' \
           -exec gzip --best --keep --force {} ';' \
           -exec brotli --best --keep {} ';'
-        # 4.5.11 still has a service worker; 26.11's package.nix dropped this
-        # line because newer releases no longer ship it.
+        # This release still has a service worker; newer nixpkgs' package.nix
+        # dropped this line because later releases no longer ship it.
         gzip --best --keep public/packs/sw.js
 
         find public/packs -type f -regextype posix-extended -iregex '.*\.(css|js|json|svg)' \
