@@ -1,256 +1,157 @@
 {
-  actioncable = {
-    dependencies = [
-      "actionpack"
-      "activesupport"
-      "nio4r"
-      "websocket-driver"
-      "zeitwerk"
-    ];
+  action_text-trix = {
+    dependencies = ["railties"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0lvcdy2akyv4ycardhqgcgnxv402vpvj9aqqcm7yyp3j1vx0qvs2";
+      sha256 = "02a0yz97d12cf6wcj5r43ak57mhlcj4r84k5ma2g570046aga4kh";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "2.1.19";
+  };
+  actioncable = {
+    dependencies = ["actionpack" "activesupport" "nio4r" "websocket-driver" "zeitwerk"];
+    groups = ["default"];
+    platforms = [];
+    source = {
+      remotes = ["https://rubygems.org"];
+      sha256 = "1z67s63cwr400z6rcrlxdq5scyjac9b2mwz9154fjwvr57vp0xh0";
+      type = "gem";
+    };
+    version = "8.1.4.1";
   };
   actionmailbox = {
-    dependencies = [
-      "actionpack"
-      "activejob"
-      "activerecord"
-      "activestorage"
-      "activesupport"
-      "mail"
-    ];
+    dependencies = ["actionpack" "activejob" "activerecord" "activestorage" "activesupport" "mail"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1j4m8q1mqlxlfrfkfk6ysyvljlb9g3bahb7c5hqq78vrdf1w6kk0";
+      sha256 = "0y4g3bp6dk416j4kq9lbzhlc2j0yq8bpk2z3p0qkwfmz8bc3vd0q";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   actionmailer = {
-    dependencies = [
-      "actionpack"
-      "actionview"
-      "activejob"
-      "activesupport"
-      "mail"
-      "rails-dom-testing"
-    ];
-    groups = [
-      "default"
-      "development"
-    ];
+    dependencies = ["actionpack" "actionview" "activejob" "activesupport" "mail" "rails-dom-testing"];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "13vxbsl5wwqw4b7cp6mmk1w35l14x3la0fxazvgpjxjca1s7inwh";
+      sha256 = "0rnhk9r93jyc5lrsrkpfgcprmkpd6h33b5qyfpb8vr24yznivdx7";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   actionpack = {
-    dependencies = [
-      "actionview"
-      "activesupport"
-      "nokogiri"
-      "rack"
-      "rack-session"
-      "rack-test"
-      "rails-dom-testing"
-      "rails-html-sanitizer"
-      "useragent"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["actionview" "activesupport" "nokogiri" "rack" "rack-session" "rack-test" "rails-dom-testing" "rails-html-sanitizer" "useragent"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0z9c60vayw2dyr7mbbfssxar966nib2mbbl3l1wg9y206dkv7j7i";
+      sha256 = "0jybf0v6vw571dpybzva6r72cbiyxchgzqdx742yylr6pmy2wvwc";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   actiontext = {
-    dependencies = [
-      "actionpack"
-      "activerecord"
-      "activestorage"
-      "activesupport"
-      "globalid"
-      "nokogiri"
-    ];
+    dependencies = ["action_text-trix" "actionpack" "activerecord" "activestorage" "activesupport" "globalid" "nokogiri"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "03959i7bsbrkj4kmzgsyk8nn7dag2y18kwdrry825s6zyil77gva";
+      sha256 = "1niq5kk32ks2fn8kzvrm3r5xdkg6zan96ry6rsznnavfq4fn2ngv";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   actionview = {
-    dependencies = [
-      "activesupport"
-      "builder"
-      "erubi"
-      "rails-dom-testing"
-      "rails-html-sanitizer"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["activesupport" "builder" "erubi" "rails-dom-testing" "rails-html-sanitizer"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "104dqwg8scbz4bn5k7ghn56jzgx91rirqj7vm15lq5qjii4jdmxx";
+      sha256 = "0azicca8i0l1rflz25vwzmaflvxyzkrjr2zyzigikh6hz2f4snyj";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   active_model_serializers = {
-    dependencies = [
-      "actionpack"
-      "activemodel"
-      "case_transform"
-      "jsonapi-renderer"
-    ];
+    dependencies = ["actionpack" "activemodel" "case_transform" "jsonapi-renderer"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0k0cig5ic38vfd7iba3rv3h7hs2lmycqp0wx4w286kmbhch5n9q8";
+      sha256 = "06h6rknvpapvx8l4sfd72msi422fghhchmqd1jn8zh7a4wd3gdma";
       type = "gem";
     };
-    version = "0.10.15";
+    version = "0.10.16";
   };
   activejob = {
-    dependencies = [
-      "activesupport"
-      "globalid"
-    ];
-    groups = [
-      "default"
-      "development"
-    ];
+    dependencies = ["activesupport" "globalid"];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1fbgjyasgmxfkiq6132084virks1ijy61s9xjh9f3sls3hjdd00r";
+      sha256 = "0ab2yd79h5xac0zmyzr3lvawl9v5kdghqjhkgxgns0d13qqwki42";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   activemodel = {
     dependencies = ["activesupport"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1xaa76rhii244d139hjx0i7xqrch77dsl57sh8k8pm5z8495xqhy";
+      sha256 = "019806vxvjp20h7k7ngp8g0cafp67pi4p7kq5n5wkyvjac8ayg06";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   activerecord = {
-    dependencies = [
-      "activemodel"
-      "activesupport"
-      "timeout"
-    ];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    dependencies = ["activemodel" "activesupport" "timeout"];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1gg77abap2jdv9bz5qx49divrym7pcagzlbpfh0pff0wjspq498q";
+      sha256 = "11vywsy6rgih4w1annn784bjg7gnmz3l4pc3gy9i1lmml2f5jrdx";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   activestorage = {
-    dependencies = [
-      "actionpack"
-      "activejob"
-      "activerecord"
-      "activesupport"
-      "marcel"
-    ];
+    dependencies = ["actionpack" "activejob" "activerecord" "activesupport" "marcel"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "07kk417yg68mcrs23lpgzh1l18bkysp6nrxykhn94mrrcibvxp7j";
+      sha256 = "0rjwy1wfs9ifg34qbhxjl1jyfw31rjm8kh52h0x7511m9w8jykhg";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   activesupport = {
-    dependencies = [
-      "base64"
-      "benchmark"
-      "bigdecimal"
-      "concurrent-ruby"
-      "connection_pool"
-      "drb"
-      "i18n"
-      "logger"
-      "minitest"
-      "securerandom"
-      "tzinfo"
-      "uri"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["base64" "bigdecimal" "concurrent-ruby" "connection_pool" "drb" "i18n" "json" "logger" "minitest" "securerandom" "tzinfo" "uri"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1rn7px77j9dar9n6gcgnawk5jivlnpswwv1yy05yk8xwkvlqf8c2";
+      sha256 = "1mvy0408pvfs4wx9qvsa7jgaw6l9d0zwg2nvzjhqap563hs4zb0n";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   addressable = {
     dependencies = ["public_suffix"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1by7h2lwziiblizpd5yx87jsq8ppdhzvwf08ga34wzqgcv1nmpvz";
+      sha256 = "0qnyv445xndwiks86azzq22pih1b3nlx5q6nbbb1vw5d070bj4sy";
       type = "gem";
     };
-    version = "2.9.0";
+    version = "2.10.0";
   };
   aes_key_wrap = {
     groups = ["default"];
@@ -273,10 +174,7 @@
     version = "0.3.0";
   };
   annotaterb = {
-    dependencies = [
-      "activerecord"
-      "activesupport"
-    ];
+    dependencies = ["activerecord" "activesupport"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -287,10 +185,7 @@
     version = "4.20.0";
   };
   ast = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -330,15 +225,7 @@
     version = "1.1238.0";
   };
   aws-sdk-core = {
-    dependencies = [
-      "aws-eventstream"
-      "aws-partitions"
-      "aws-sigv4"
-      "base64"
-      "bigdecimal"
-      "jmespath"
-      "logger"
-    ];
+    dependencies = ["aws-eventstream" "aws-partitions" "aws-sigv4" "base64" "bigdecimal" "jmespath" "logger"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -349,10 +236,7 @@
     version = "3.244.0";
   };
   aws-sdk-kms = {
-    dependencies = [
-      "aws-sdk-core"
-      "aws-sigv4"
-    ];
+    dependencies = ["aws-sdk-core" "aws-sigv4"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -363,11 +247,7 @@
     version = "1.123.0";
   };
   aws-sdk-s3 = {
-    dependencies = [
-      "aws-sdk-core"
-      "aws-sdk-kms"
-      "aws-sigv4"
-    ];
+    dependencies = ["aws-sdk-core" "aws-sdk-kms" "aws-sigv4"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -400,13 +280,7 @@
     version = "0.5.9.1";
   };
   base64 = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -426,10 +300,7 @@
     version = "0.2.1";
   };
   bcrypt = {
-    groups = [
-      "default"
-      "pam_authentication"
-    ];
+    groups = ["default" "pam_authentication"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -439,13 +310,7 @@
     version = "3.1.22";
   };
   benchmark = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -455,11 +320,7 @@
     version = "0.5.0";
   };
   better_errors = {
-    dependencies = [
-      "erubi"
-      "rack"
-      "rouge"
-    ];
+    dependencies = ["erubi" "rack" "rouge"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -470,14 +331,7 @@
     version = "2.10.1";
   };
   bigdecimal = {
-    groups = [
-      "default"
-      "development"
-      "opentelemetry"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "opentelemetry" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -523,10 +377,10 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "003xl226y120cbq1n99805jw6w75gcz1gs941yz3h7li3qy3kqha";
+      sha256 = "0jhnvalyqhjv10y2m804z2s9wabmys4a4di6187jjch3qy4an2y6";
       type = "gem";
     };
-    version = "1.18.6";
+    version = "1.24.6";
   };
   brakeman = {
     dependencies = ["racc"];
@@ -550,13 +404,7 @@
     version = "6.2.0";
   };
   builder = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -577,16 +425,7 @@
     version = "0.9.2";
   };
   capybara = {
-    dependencies = [
-      "addressable"
-      "matrix"
-      "mini_mime"
-      "nokogiri"
-      "rack"
-      "rack-test"
-      "regexp_parser"
-      "xpath"
-    ];
+    dependencies = ["addressable" "matrix" "mini_mime" "nokogiri" "rack" "rack-test" "regexp_parser" "xpath"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -597,11 +436,7 @@
     version = "3.40.0";
   };
   capybara-playwright-driver = {
-    dependencies = [
-      "addressable"
-      "capybara"
-      "playwright-ruby-client"
-    ];
+    dependencies = ["addressable" "capybara" "playwright-ruby-client"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -627,10 +462,10 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1w3d5dhx4vjd707ihkcmq7fy78p5fgawcjdqw2byxnfw32gzgkbr";
+      sha256 = "1kcqbgxqyb9bidf8ygfcw0f75knqli9sm4f9mavmcfcqis6rvc78";
       type = "gem";
     };
-    version = "0.5.10.1";
+    version = "0.6.2.2";
   };
   cgi = {
     groups = ["default"];
@@ -653,11 +488,7 @@
     version = "0.7.9";
   };
   chewy = {
-    dependencies = [
-      "activesupport"
-      "elasticsearch"
-      "elasticsearch-dsl"
-    ];
+    dependencies = ["activesupport" "elasticsearch" "elasticsearch-dsl"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -669,11 +500,7 @@
   };
   childprocess = {
     dependencies = ["logger"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -723,60 +550,39 @@
     version = "0.1";
   };
   concurrent-ruby = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1ipbrgvf0pp6zxdk5ascp6i29aybz2bx9wdrlchjmpx6mhvkwfw1";
+      sha256 = "1qfi2ns3zwkgq616fc127xiqhan7g7m7gqpwriwcr34nds1vxwdj";
       type = "gem";
     };
-    version = "1.3.5";
+    version = "1.3.8";
   };
   connection_pool = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "02p7l47gvchbvnbag6kb4x2hg8n28r25ybslyvrr2q214wir5qg9";
+      sha256 = "02ifws3c4x7b54fv17sm4cca18d2pfw1saxpdji2lbd1f6xgbzrk";
       type = "gem";
     };
-    version = "2.5.4";
+    version = "3.0.2";
   };
   cose = {
-    dependencies = [
-      "cbor"
-      "openssl-signature_algorithm"
-    ];
+    dependencies = ["cbor" "openssl-signature_algorithm"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1rbdzl9n8ppyp38y75hw06s17kp922ybj6jfvhz52p83dg6xpm6m";
+      sha256 = "0higp0ncrbjskq5qbxq1wnidc6i8ifrr3nsfn2ad38mm3b1nd39c";
       type = "gem";
     };
-    version = "1.3.1";
+    version = "1.4.0";
   };
   crack = {
-    dependencies = [
-      "bigdecimal"
-      "rexml"
-    ];
-    groups = [
-      "default"
-      "test"
-    ];
+    dependencies = ["bigdecimal" "rexml"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -786,20 +592,14 @@
     version = "1.0.1";
   };
   crass = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0pfl5c0pyqaparxaqxi6s4gfl21bdldwiawrc0aknyvflli60lfw";
+      sha256 = "1zjfw8xs3zlqaa07s4m500x84i6437l9r9mk4dwqx7y5lb3la0bs";
       type = "gem";
     };
-    version = "1.0.6";
+    version = "1.0.8";
   };
   css_parser = {
     dependencies = ["addressable"];
@@ -823,10 +623,7 @@
     version = "3.3.5";
   };
   database_cleaner-active_record = {
-    dependencies = [
-      "activerecord"
-      "database_cleaner-core"
-    ];
+    dependencies = ["activerecord" "database_cleaner-core"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -837,10 +634,7 @@
     version = "2.2.2";
   };
   database_cleaner-core = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -850,13 +644,7 @@
     version = "2.0.1";
   };
   date = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -866,14 +654,8 @@
     version = "3.4.1";
   };
   debug = {
-    dependencies = [
-      "irb"
-      "reline"
-    ];
-    groups = [
-      "development"
-      "test"
-    ];
+    dependencies = ["irb" "reline"];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -883,10 +665,7 @@
     version = "1.11.0";
   };
   debug_inspector = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -896,17 +675,8 @@
     version = "1.2.0";
   };
   devise = {
-    dependencies = [
-      "bcrypt"
-      "orm_adapter"
-      "railties"
-      "responders"
-      "warden"
-    ];
-    groups = [
-      "default"
-      "pam_authentication"
-    ];
+    dependencies = ["bcrypt" "orm_adapter" "railties" "responders" "warden"];
+    groups = ["default" "pam_authentication"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -916,12 +686,7 @@
     version = "5.0.4";
   };
   devise-two-factor = {
-    dependencies = [
-      "activesupport"
-      "devise"
-      "railties"
-      "rotp"
-    ];
+    dependencies = ["activesupport" "devise" "railties" "rotp"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -932,10 +697,7 @@
     version = "6.4.0";
   };
   devise_pam_authenticatable2 = {
-    dependencies = [
-      "devise"
-      "rpam2"
-    ];
+    dependencies = ["devise" "rpam2"];
     groups = ["pam_authentication"];
     platforms = [];
     source = {
@@ -946,11 +708,7 @@
     version = "9.2.0";
   };
   diff-lcs = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -971,10 +729,7 @@
     version = "1.4.0";
   };
   docile = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1015,13 +770,7 @@
     version = "3.1.8";
   };
   drb = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1041,10 +790,7 @@
     version = "1.3.0";
   };
   elasticsearch = {
-    dependencies = [
-      "elasticsearch-api"
-      "elasticsearch-transport"
-    ];
+    dependencies = ["elasticsearch-api" "elasticsearch-transport"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1076,11 +822,7 @@
     version = "0.1.10";
   };
   elasticsearch-transport = {
-    dependencies = [
-      "base64"
-      "faraday"
-      "multi_json"
-    ];
+    dependencies = ["base64" "faraday" "multi_json"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1091,11 +833,7 @@
     version = "7.17.11";
   };
   email_spec = {
-    dependencies = [
-      "htmlentities"
-      "launchy"
-      "mail"
-    ];
+    dependencies = ["htmlentities" "launchy" "mail"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -1117,13 +855,7 @@
     version = "2.2.4";
   };
   erb = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1133,13 +865,7 @@
     version = "6.0.4";
   };
   erubi = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1165,16 +891,13 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1gj6h2r9ylkmz9wjlf6p04d3hw99qfnf0wb081lzjx3alk13ngfq";
+      sha256 = "0l3dpg45i74ap1d7c4wyrdlc67l9vj4kgzv2l2r8mg1304fss0y5";
       type = "gem";
     };
-    version = "1.3.0";
+    version = "1.5.0";
   };
   fabrication = {
-    groups = [
-      "development"
-      "test"
-    ];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1185,10 +908,7 @@
   };
   faker = {
     dependencies = ["i18n"];
-    groups = [
-      "development"
-      "test"
-    ];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1198,19 +918,15 @@
     version = "3.5.2";
   };
   faraday = {
-    dependencies = [
-      "faraday-net_http"
-      "json"
-      "logger"
-    ];
+    dependencies = ["faraday-net_http" "json" "logger"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1b930ag8nh99v8n9645ac1wcah9fx0mclbp323q4i1ly9acvkk3k";
+      sha256 = "0y7j6yzv07zggic6g0p2v1ivnvkzsbqjnfdl4215qqb6cxz290hq";
       type = "gem";
     };
-    version = "2.14.2";
+    version = "2.14.3";
   };
   faraday-follow_redirects = {
     dependencies = ["faraday"];
@@ -1276,10 +992,7 @@
     version = "1.17.2";
   };
   ffi-compiler = {
-    dependencies = [
-      "ffi"
-      "rake"
-    ];
+    dependencies = ["ffi" "rake"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1290,14 +1003,8 @@
     version = "1.3.2";
   };
   flatware = {
-    dependencies = [
-      "drb"
-      "thor"
-    ];
-    groups = [
-      "default"
-      "test"
-    ];
+    dependencies = ["drb" "thor"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1307,10 +1014,7 @@
     version = "2.3.4";
   };
   flatware-rspec = {
-    dependencies = [
-      "flatware"
-      "rspec"
-    ];
+    dependencies = ["flatware" "rspec"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -1321,12 +1025,7 @@
     version = "2.3.4";
   };
   fog-core = {
-    dependencies = [
-      "builder"
-      "excon"
-      "formatador"
-      "mime-types"
-    ];
+    dependencies = ["builder" "excon" "formatador" "mime-types"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1337,10 +1036,7 @@
     version = "2.6.0";
   };
   fog-json = {
-    dependencies = [
-      "fog-core"
-      "multi_json"
-    ];
+    dependencies = ["fog-core" "multi_json"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1351,10 +1047,7 @@
     version = "1.2.0";
   };
   fog-openstack = {
-    dependencies = [
-      "fog-core"
-      "fog-json"
-    ];
+    dependencies = ["fog-core" "fog-json"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1386,10 +1079,7 @@
     version = "1.3.3";
   };
   fugit = {
-    dependencies = [
-      "et-orbi"
-      "raabro"
-    ];
+    dependencies = ["et-orbi" "raabro"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1401,10 +1091,7 @@
   };
   globalid = {
     dependencies = ["activesupport"];
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1414,14 +1101,8 @@
     version = "1.3.0";
   };
   google-protobuf = {
-    dependencies = [
-      "bigdecimal"
-      "rake"
-    ];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    dependencies = ["bigdecimal" "rake"];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1432,10 +1113,7 @@
   };
   googleapis-common-protos-types = {
     dependencies = ["google-protobuf"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1445,15 +1123,8 @@
     version = "1.22.0";
   };
   haml = {
-    dependencies = [
-      "temple"
-      "thor"
-      "tilt"
-    ];
-    groups = [
-      "default"
-      "development"
-    ];
+    dependencies = ["temple" "thor" "tilt"];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1463,12 +1134,7 @@
     version = "6.3.0";
   };
   haml-rails = {
-    dependencies = [
-      "actionpack"
-      "activesupport"
-      "haml"
-      "railties"
-    ];
+    dependencies = ["actionpack" "activesupport" "haml" "railties"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1479,13 +1145,7 @@
     version = "3.0.0";
   };
   haml_lint = {
-    dependencies = [
-      "haml"
-      "parallel"
-      "rainbow"
-      "rubocop"
-      "sysexits"
-    ];
+    dependencies = ["haml" "parallel" "rainbow" "rubocop" "sysexits"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -1496,10 +1156,7 @@
     version = "0.66.0";
   };
   hashdiff = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1509,14 +1166,15 @@
     version = "1.2.1";
   };
   hashie = {
+    dependencies = ["logger"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1nh3arcrbz1rc1cr59qm53sdhqm137b258y8rcb4cvd3y98lwv4x";
+      sha256 = "0w1qrab701d3a63aj2qavwc2fpcqmkzzh1w2x93c88zkjqc4frn2";
       type = "gem";
     };
-    version = "5.0.0";
+    version = "5.1.0";
   };
   hcaptcha = {
     dependencies = ["json"];
@@ -1531,10 +1189,7 @@
   };
   highline = {
     dependencies = ["reline"];
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1575,10 +1230,7 @@
     version = "0.3.0";
   };
   htmlentities = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1588,12 +1240,7 @@
     version = "4.3.4";
   };
   http = {
-    dependencies = [
-      "addressable"
-      "http-cookie"
-      "http-form_data"
-      "llhttp-ffi"
-    ];
+    dependencies = ["addressable" "http-cookie" "http-form_data" "llhttp-ffi"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1646,49 +1293,29 @@
     version = "2.9.0";
   };
   httplog = {
-    dependencies = [
-      "rack"
-      "rainbow"
-    ];
+    dependencies = ["benchmark" "rack" "rainbow"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "04d75idhzybfr1zn0n8c6mk3ssgl3vh6cqkgcwc5rr0csh0sf3gb";
+      sha256 = "1gq7cra0d9h5mc1295h3xknqwany9xbxasgliyq6axr74rmbs51b";
       type = "gem";
     };
-    version = "1.7.3";
+    version = "1.8.0";
   };
   i18n = {
     dependencies = ["concurrent-ruby"];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "03sx3ahz1v5kbqjwxj48msw3maplpp2iyzs22l4jrzrqh4zmgfnf";
+      sha256 = "1dfikmmd9dllirsfq0kjiyxpmlq0afkxm5sslsr97r9g85ifpy80";
       type = "gem";
     };
-    version = "1.14.7";
+    version = "1.15.2";
   };
   i18n-tasks = {
-    dependencies = [
-      "activesupport"
-      "ast"
-      "erubi"
-      "highline"
-      "i18n"
-      "parser"
-      "rails-i18n"
-      "rainbow"
-      "ruby-progressbar"
-      "terminal-table"
-    ];
+    dependencies = ["activesupport" "ast" "erubi" "highline" "i18n" "parser" "rails-i18n" "rainbow" "ruby-progressbar" "terminal-table"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -1709,10 +1336,7 @@
     version = "0.1.5";
   };
   inline_svg = {
-    dependencies = [
-      "activesupport"
-      "nokogiri"
-    ];
+    dependencies = ["activesupport" "nokogiri"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1723,13 +1347,7 @@
     version = "1.10.0";
   };
   io-console = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1739,18 +1357,8 @@
     version = "0.8.1";
   };
   irb = {
-    dependencies = [
-      "pp"
-      "rdoc"
-      "reline"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["pp" "rdoc" "reline"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1760,11 +1368,7 @@
     version = "1.15.3";
   };
   jd-paperclip-azure = {
-    dependencies = [
-      "addressable"
-      "azure-blob"
-      "hashie"
-    ];
+    dependencies = ["addressable" "azure-blob" "hashie"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1785,18 +1389,14 @@
     version = "1.6.2";
   };
   json = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "05ni5q7mrbcqisz4xfzb7xznbx3wn1q55p5mwf97cdp5alrk9y6i";
+      sha256 = "0shwgjqbj856mb6m9kgkpy08nhym2gdvc2yaprlimfmky9y3n78z";
       type = "gem";
     };
-    version = "2.15.2.1";
+    version = "2.21.2";
   };
   json-canonicalization = {
     groups = ["default"];
@@ -1809,14 +1409,7 @@
     version = "1.0.0";
   };
   json-jwt = {
-    dependencies = [
-      "activesupport"
-      "aes_key_wrap"
-      "base64"
-      "bindata"
-      "faraday"
-      "faraday-follow_redirects"
-    ];
+    dependencies = ["activesupport" "aes_key_wrap" "base64" "bindata" "faraday" "faraday-follow_redirects"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1827,15 +1420,7 @@
     version = "1.17.0";
   };
   json-ld = {
-    dependencies = [
-      "htmlentities"
-      "json-canonicalization"
-      "link_header"
-      "multi_json"
-      "rack"
-      "rdf"
-      "rexml"
-    ];
+    dependencies = ["htmlentities" "json-canonicalization" "link_header" "multi_json" "rack" "rdf" "rexml"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1846,10 +1431,7 @@
     version = "3.3.2";
   };
   json-ld-preloaded = {
-    dependencies = [
-      "json-ld"
-      "rdf"
-    ];
+    dependencies = ["json-ld" "rdf"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1860,10 +1442,7 @@
     version = "3.3.2";
   };
   json-schema = {
-    dependencies = [
-      "addressable"
-      "bigdecimal"
-    ];
+    dependencies = ["addressable" "bigdecimal"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -1895,12 +1474,7 @@
     version = "2.10.3";
   };
   kaminari = {
-    dependencies = [
-      "activesupport"
-      "kaminari-actionview"
-      "kaminari-activerecord"
-      "kaminari-core"
-    ];
+    dependencies = ["activesupport" "kaminari-actionview" "kaminari-activerecord" "kaminari-core"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1911,10 +1485,7 @@
     version = "1.2.2";
   };
   kaminari-actionview = {
-    dependencies = [
-      "actionview"
-      "kaminari-core"
-    ];
+    dependencies = ["actionview" "kaminari-core"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1925,10 +1496,7 @@
     version = "1.2.2";
   };
   kaminari-activerecord = {
-    dependencies = [
-      "activerecord"
-      "kaminari-core"
-    ];
+    dependencies = ["activerecord" "kaminari-core"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1949,13 +1517,7 @@
     version = "1.2.2";
   };
   kt-paperclip = {
-    dependencies = [
-      "activemodel"
-      "activesupport"
-      "marcel"
-      "mime-types"
-      "terrapin"
-    ];
+    dependencies = ["activemodel" "activesupport" "marcel" "mime-types" "terrapin"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -1966,10 +1528,7 @@
     version = "7.2.2";
   };
   language_server-protocol = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -1979,16 +1538,8 @@
     version = "3.17.0.5";
   };
   launchy = {
-    dependencies = [
-      "addressable"
-      "childprocess"
-      "logger"
-    ];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    dependencies = ["addressable" "childprocess" "logger"];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2009,12 +1560,7 @@
     version = "1.10.0";
   };
   letter_opener_web = {
-    dependencies = [
-      "actionmailer"
-      "letter_opener"
-      "railties"
-      "rexml"
-    ];
+    dependencies = ["actionmailer" "letter_opener" "railties" "rexml"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -2035,10 +1581,7 @@
     version = "0.0.8";
   };
   lint_roller = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2048,17 +1591,7 @@
     version = "1.1.0";
   };
   linzer = {
-    dependencies = [
-      "cgi"
-      "forwardable"
-      "logger"
-      "net-http"
-      "openssl"
-      "rack"
-      "starry"
-      "stringio"
-      "uri"
-    ];
+    dependencies = ["cgi" "forwardable" "logger" "net-http" "openssl" "rack" "starry" "stringio" "uri"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2069,10 +1602,7 @@
     version = "0.7.7";
   };
   llhttp-ffi = {
-    dependencies = [
-      "ffi-compiler"
-      "rake"
-    ];
+    dependencies = ["ffi-compiler" "rake"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2083,13 +1613,7 @@
     version = "0.5.1";
   };
   logger = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2099,12 +1623,7 @@
     version = "1.7.0";
   };
   lograge = {
-    dependencies = [
-      "actionpack"
-      "activesupport"
-      "railties"
-      "request_store"
-    ];
+    dependencies = ["actionpack" "activesupport" "railties" "request_store"];
     groups = ["production"];
     platforms = [];
     source = {
@@ -2115,45 +1634,26 @@
     version = "0.14.0";
   };
   loofah = {
-    dependencies = [
-      "crass"
-      "nokogiri"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["crass" "nokogiri"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0dx316q03x6rpdbl610rdaj2vfd5s8fanixk21j4gv3h5f230nk5";
+      sha256 = "0p0qn2srqbak6x75qp2igv0bfcijb46m6q7m1pl7sancy3p18psl";
       type = "gem";
     };
-    version = "2.24.1";
+    version = "2.25.3";
   };
   mail = {
-    dependencies = [
-      "logger"
-      "mini_mime"
-      "net-imap"
-      "net-pop"
-      "net-smtp"
-    ];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    dependencies = ["logger" "mini_mime" "net-imap" "net-pop" "net-smtp"];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0ha9sgkfqna62c1basc17dkx91yk7ppgjq32k4nhrikirlz6g9kg";
+      sha256 = "1s30l5z7jkazgi4m6l6mh80rgsyhh2pp1pa5h70xclsj8z54wmq6";
       type = "gem";
     };
-    version = "2.9.0";
+    version = "2.9.1";
   };
   marcel = {
     groups = ["default"];
@@ -2177,10 +1677,7 @@
     version = "1.2.1";
   };
   matrix = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2190,10 +1687,7 @@
     version = "0.4.3";
   };
   memory_profiler = {
-    groups = [
-      "development"
-      "test"
-    ];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2203,14 +1697,8 @@
     version = "1.1.0";
   };
   mime-types = {
-    dependencies = [
-      "logger"
-      "mime-types-data"
-    ];
-    groups = [
-      "default"
-      "test"
-    ];
+    dependencies = ["logger" "mime-types-data"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2220,10 +1708,7 @@
     version = "3.7.0";
   };
   mime-types-data = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2233,11 +1718,7 @@
     version = "3.2025.0924";
   };
   mini_mime = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2247,13 +1728,7 @@
     version = "1.1.5";
   };
   mini_portile2 = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2263,30 +1738,25 @@
     version = "2.8.9";
   };
   minitest = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["drb" "prism"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0c1c9lr7h0bnf48xj5sylg2cs2awrb0hfxwimiz4yfl6kz87m0gm";
+      sha256 = "1wfnqyfayx9n9j7x871v2ars4hjhfisi1dl24fa64ylq3mns6ghm";
       type = "gem";
     };
-    version = "5.26.0";
+    version = "6.0.6";
   };
   msgpack = {
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0cnpnbn2yivj9gxkh8mjklbgnpx6nf7b8j2hky01dl0040hy0k76";
+      sha256 = "0cyzl8cshfjkvhm980aak1fp5czli9zjqpfrx3k4g42z3dvfrvyz";
       type = "gem";
     };
-    version = "1.8.0";
+    version = "1.8.7";
   };
   multi_json = {
     groups = ["default"];
@@ -2320,28 +1790,18 @@
     version = "0.6.0";
   };
   net-imap = {
-    dependencies = [
-      "date"
-      "net-protocol"
-    ];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    dependencies = ["date" "net-protocol"];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "012snp6vxhclyjna9srdwzarvz8nvm3g18r4fddidm35il0wm40m";
+      sha256 = "0506bhwr62szwcagcvxayhwz0d20k5ax1sh742va3mjnnkqcfkgn";
       type = "gem";
     };
-    version = "0.5.14";
+    version = "0.5.15";
   };
   net-ldap = {
-    dependencies = [
-      "base64"
-      "ostruct"
-    ];
+    dependencies = ["base64" "ostruct"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2353,11 +1813,7 @@
   };
   net-pop = {
     dependencies = ["net-protocol"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2368,11 +1824,7 @@
   };
   net-protocol = {
     dependencies = ["timeout"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2383,11 +1835,7 @@
   };
   net-smtp = {
     dependencies = ["net-protocol"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2407,61 +1855,40 @@
     version = "2.7.4";
   };
   nokogiri = {
-    dependencies = [
-      "mini_portile2"
-      "racc"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["mini_portile2" "racc"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1s30b7h7qpyim30m8060xs415mbr3ci7i5hdg09chh1aqfx2qcbq";
+      sha256 = "1f4jz6yhzj7i8gl2zif4pld2plxalkf6pcbp4y3qzcacql3lbsdb";
       type = "gem";
     };
-    version = "1.19.3";
+    version = "1.19.7";
   };
   oj = {
-    dependencies = [
-      "bigdecimal"
-      "ostruct"
-    ];
+    dependencies = ["bigdecimal" "ostruct"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1cajn3ylwhby1x51d9hbchm964qwb5zp63f7sfdm55n85ffn1ara";
+      sha256 = "1v87lxi5cdaw3fvdf046fwzrgfbmi2ndkl31clh4zb5p1dxrdqzb";
       type = "gem";
     };
-    version = "3.16.11";
+    version = "3.17.3";
   };
   omniauth = {
-    dependencies = [
-      "hashie"
-      "logger"
-      "rack"
-      "rack-protection"
-    ];
+    dependencies = ["hashie" "logger" "rack" "rack-protection"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0g3n12k5npmmgai2cs3snimy6r7h0bvalhjxv0fjxlphjq25p822";
+      sha256 = "0r9ai368s111g4fgvm37w2vcw5n3h36rc30mj3ms86fyg2jlzjf2";
       type = "gem";
     };
-    version = "2.1.4";
+    version = "2.4.2";
   };
   omniauth-cas = {
-    dependencies = [
-      "addressable"
-      "nokogiri"
-      "omniauth"
-    ];
+    dependencies = ["addressable" "nokogiri" "omniauth"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2472,24 +1899,18 @@
     version = "3.0.2";
   };
   omniauth-rails_csrf_protection = {
-    dependencies = [
-      "actionpack"
-      "omniauth"
-    ];
+    dependencies = ["actionpack" "omniauth"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1q2zvkw34vk1vyhn5kp30783w1wzam9i9g5ygsdjn2gz59kzsw0i";
+      sha256 = "0bf3m2ds78scmgacb1wx38zjj1czzkym0bdmgi9vn99rgr6j1qy6";
       type = "gem";
     };
-    version = "1.0.2";
+    version = "2.0.1";
   };
   omniauth-saml = {
-    dependencies = [
-      "omniauth"
-      "ruby-saml"
-    ];
+    dependencies = ["omniauth" "ruby-saml"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2500,10 +1921,7 @@
     version = "2.2.4";
   };
   omniauth_openid_connect = {
-    dependencies = [
-      "omniauth"
-      "openid_connect"
-    ];
+    dependencies = ["omniauth" "openid_connect"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2514,20 +1932,7 @@
     version = "0.8.0";
   };
   openid_connect = {
-    dependencies = [
-      "activemodel"
-      "attr_required"
-      "email_validator"
-      "faraday"
-      "faraday-follow_redirects"
-      "json-jwt"
-      "mail"
-      "rack-oauth2"
-      "swd"
-      "tzinfo"
-      "validate_url"
-      "webfinger"
-    ];
+    dependencies = ["activemodel" "attr_required" "email_validator" "faraday" "faraday-follow_redirects" "json-jwt" "mail" "rack-oauth2" "swd" "tzinfo" "validate_url" "webfinger"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -2559,10 +1964,7 @@
     version = "1.3.0";
   };
   opentelemetry-api = {
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2573,10 +1975,7 @@
   };
   opentelemetry-common = {
     dependencies = ["opentelemetry-api"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2586,14 +1985,7 @@
     version = "0.23.0";
   };
   opentelemetry-exporter-otlp = {
-    dependencies = [
-      "google-protobuf"
-      "googleapis-common-protos-types"
-      "opentelemetry-api"
-      "opentelemetry-common"
-      "opentelemetry-sdk"
-      "opentelemetry-semantic_conventions"
-    ];
+    dependencies = ["google-protobuf" "googleapis-common-protos-types" "opentelemetry-api" "opentelemetry-common" "opentelemetry-sdk" "opentelemetry-semantic_conventions"];
     groups = ["opentelemetry"];
     platforms = [];
     source = {
@@ -2605,10 +1997,7 @@
   };
   opentelemetry-helpers-sql = {
     dependencies = ["opentelemetry-api"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2619,10 +2008,7 @@
   };
   opentelemetry-helpers-sql-obfuscation = {
     dependencies = ["opentelemetry-common"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2633,10 +2019,7 @@
   };
   opentelemetry-instrumentation-action_mailer = {
     dependencies = ["opentelemetry-instrumentation-active_support"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2647,10 +2030,7 @@
   };
   opentelemetry-instrumentation-action_pack = {
     dependencies = ["opentelemetry-instrumentation-rack"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2661,10 +2041,7 @@
   };
   opentelemetry-instrumentation-action_view = {
     dependencies = ["opentelemetry-instrumentation-active_support"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2697,10 +2074,7 @@
   };
   opentelemetry-instrumentation-active_record = {
     dependencies = ["opentelemetry-instrumentation-base"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2711,10 +2085,7 @@
   };
   opentelemetry-instrumentation-active_storage = {
     dependencies = ["opentelemetry-instrumentation-active_support"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2725,10 +2096,7 @@
   };
   opentelemetry-instrumentation-active_support = {
     dependencies = ["opentelemetry-instrumentation-base"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2738,15 +2106,8 @@
     version = "0.10.1";
   };
   opentelemetry-instrumentation-base = {
-    dependencies = [
-      "opentelemetry-api"
-      "opentelemetry-common"
-      "opentelemetry-registry"
-    ];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    dependencies = ["opentelemetry-api" "opentelemetry-common" "opentelemetry-registry"];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2822,11 +2183,7 @@
     version = "0.26.0";
   };
   opentelemetry-instrumentation-pg = {
-    dependencies = [
-      "opentelemetry-helpers-sql"
-      "opentelemetry-helpers-sql-obfuscation"
-      "opentelemetry-instrumentation-base"
-    ];
+    dependencies = ["opentelemetry-helpers-sql" "opentelemetry-helpers-sql-obfuscation" "opentelemetry-instrumentation-base"];
     groups = ["opentelemetry"];
     platforms = [];
     source = {
@@ -2848,16 +2205,7 @@
     version = "0.29.0";
   };
   opentelemetry-instrumentation-rails = {
-    dependencies = [
-      "opentelemetry-instrumentation-action_mailer"
-      "opentelemetry-instrumentation-action_pack"
-      "opentelemetry-instrumentation-action_view"
-      "opentelemetry-instrumentation-active_job"
-      "opentelemetry-instrumentation-active_record"
-      "opentelemetry-instrumentation-active_storage"
-      "opentelemetry-instrumentation-active_support"
-      "opentelemetry-instrumentation-concurrent_ruby"
-    ];
+    dependencies = ["opentelemetry-instrumentation-action_mailer" "opentelemetry-instrumentation-action_pack" "opentelemetry-instrumentation-action_view" "opentelemetry-instrumentation-active_job" "opentelemetry-instrumentation-active_record" "opentelemetry-instrumentation-active_storage" "opentelemetry-instrumentation-active_support" "opentelemetry-instrumentation-concurrent_ruby"];
     groups = ["opentelemetry"];
     platforms = [];
     source = {
@@ -2891,10 +2239,7 @@
   };
   opentelemetry-registry = {
     dependencies = ["opentelemetry-api"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2904,12 +2249,7 @@
     version = "0.4.0";
   };
   opentelemetry-sdk = {
-    dependencies = [
-      "opentelemetry-api"
-      "opentelemetry-common"
-      "opentelemetry-registry"
-      "opentelemetry-semantic_conventions"
-    ];
+    dependencies = ["opentelemetry-api" "opentelemetry-common" "opentelemetry-registry" "opentelemetry-semantic_conventions"];
     groups = ["opentelemetry"];
     platforms = [];
     source = {
@@ -2921,10 +2261,7 @@
   };
   opentelemetry-semantic_conventions = {
     dependencies = ["opentelemetry-api"];
-    groups = [
-      "default"
-      "opentelemetry"
-    ];
+    groups = ["default" "opentelemetry"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2934,10 +2271,7 @@
     version = "1.36.0";
   };
   orm_adapter = {
-    groups = [
-      "default"
-      "pam_authentication"
-    ];
+    groups = ["default" "pam_authentication"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2968,10 +2302,7 @@
     version = "2.14.23";
   };
   parallel = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -2981,14 +2312,8 @@
     version = "1.27.0";
   };
   parser = {
-    dependencies = [
-      "ast"
-      "racc"
-    ];
-    groups = [
-      "default"
-      "development"
-    ];
+    dependencies = ["ast" "racc"];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3040,10 +2365,7 @@
     version = "3.7.0";
   };
   playwright-ruby-client = {
-    dependencies = [
-      "concurrent-ruby"
-      "mime-types"
-    ];
+    dependencies = ["concurrent-ruby" "mime-types"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -3055,13 +2377,7 @@
   };
   pp = {
     dependencies = ["prettyprint"];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3071,11 +2387,7 @@
     version = "0.6.3";
   };
   premailer = {
-    dependencies = [
-      "addressable"
-      "css_parser"
-      "htmlentities"
-    ];
+    dependencies = ["addressable" "css_parser" "htmlentities"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3086,11 +2398,7 @@
     version = "1.27.0";
   };
   premailer-rails = {
-    dependencies = [
-      "actionmailer"
-      "net-smtp"
-      "premailer"
-    ];
+    dependencies = ["actionmailer" "net-smtp" "premailer"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3101,13 +2409,7 @@
     version = "1.12.0";
   };
   prettyprint = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3117,10 +2419,7 @@
     version = "0.2.0";
   };
   prism = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3141,11 +2440,7 @@
     version = "2.3.0";
   };
   propshaft = {
-    dependencies = [
-      "actionpack"
-      "activesupport"
-      "rack"
-    ];
+    dependencies = ["actionpack" "activesupport" "rack"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3156,17 +2451,8 @@
     version = "1.3.1";
   };
   psych = {
-    dependencies = [
-      "date"
-      "stringio"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["date" "stringio"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3176,11 +2462,7 @@
     version = "5.2.6";
   };
   public_suffix = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3195,10 +2477,10 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1pa9zpr51kqnsq549p6apvnr95s9flx6bnwqii24s8jg2b5i0p74";
+      sha256 = "1m1haw8w6c059p4v2jry03f2qvcvv07xj9mh7nhfzybqxw5yv0wd";
       type = "gem";
     };
-    version = "7.1.0";
+    version = "7.2.3";
   };
   pundit = {
     dependencies = ["activesupport"];
@@ -3222,13 +2504,7 @@
     version = "1.4.0";
   };
   racc = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3238,20 +2514,14 @@
     version = "1.8.1";
   };
   rack = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1hhjy9gcp52dzij05gmidqac8g28ski5xm67prwmdqmjfcgqxmsy";
+      sha256 = "1k0d8vpg160wjnp344wyn3jp70c8paz3nhglrzninihciz8c2dc2";
       type = "gem";
     };
-    version = "3.2.6";
+    version = "3.2.9";
   };
   rack-attack = {
     dependencies = ["rack"];
@@ -3265,10 +2535,7 @@
     version = "6.8.0";
   };
   rack-cors = {
-    dependencies = [
-      "logger"
-      "rack"
-    ];
+    dependencies = ["logger" "rack"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3279,14 +2546,7 @@
     version = "3.0.0";
   };
   rack-oauth2 = {
-    dependencies = [
-      "activesupport"
-      "attr_required"
-      "faraday"
-      "faraday-follow_redirects"
-      "json-jwt"
-      "rack"
-    ];
+    dependencies = ["activesupport" "attr_required" "faraday" "faraday-follow_redirects" "json-jwt" "rack"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3297,19 +2557,15 @@
     version = "2.2.1";
   };
   rack-protection = {
-    dependencies = [
-      "base64"
-      "logger"
-      "rack"
-    ];
+    dependencies = ["base64" "logger" "rack"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0sniswjyi0yn949l776h7f67rvx5w9f04wh69z5g19vlsnjm98ji";
+      sha256 = "16as0s0hg7a7mhrcv4dpavawxwdiidbcwlj4ai0l0b26mr6pcx8f";
       type = "gem";
     };
-    version = "4.1.1";
+    version = "4.2.2";
   };
   rack-proxy = {
     dependencies = ["rack"];
@@ -3317,23 +2573,14 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "12jw7401j543fj8cc83lmw72d8k6bxvkp9rvbifi88hh01blnsj4";
+      sha256 = "1biqhfhcan9mv06312r27ibw9r25530a7if7aa70wmalfbkq4r0k";
       type = "gem";
     };
-    version = "0.7.7";
+    version = "1.0.3";
   };
   rack-session = {
-    dependencies = [
-      "base64"
-      "rack"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["base64" "rack"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3344,13 +2591,7 @@
   };
   rack-test = {
     dependencies = ["rack"];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3361,13 +2602,7 @@
   };
   rackup = {
     dependencies = ["rack"];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3377,42 +2612,19 @@
     version = "2.2.1";
   };
   rails = {
-    dependencies = [
-      "actioncable"
-      "actionmailbox"
-      "actionmailer"
-      "actionpack"
-      "actiontext"
-      "actionview"
-      "activejob"
-      "activemodel"
-      "activerecord"
-      "activestorage"
-      "activesupport"
-      "railties"
-    ];
+    dependencies = ["actioncable" "actionmailbox" "actionmailer" "actionpack" "actiontext" "actionview" "activejob" "activemodel" "activerecord" "activestorage" "activesupport" "railties"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "158p3fwnl81mg37jq599cil6vj0vl1hs1qwvrfxcl99rz68firqx";
+      sha256 = "1g2hjr78884v1rb7wnhbwvgahk1dc8kfir980vkdcfvis853lp1n";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   rails-dom-testing = {
-    dependencies = [
-      "activesupport"
-      "minitest"
-      "nokogiri"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["activesupport" "minitest" "nokogiri"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3422,34 +2634,19 @@
     version = "2.3.0";
   };
   rails-html-sanitizer = {
-    dependencies = [
-      "loofah"
-      "nokogiri"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["loofah" "nokogiri"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0q55i6mpad20m2x1lg5pkqfpbmmapk0sjsrvr1sqgnj2hb5f5z1m";
+      sha256 = "0914z9493y3bjhm1c5hn4yp8djqlfma3qiw24a7gqfb6g9dz87m2";
       type = "gem";
     };
-    version = "1.6.2";
+    version = "1.7.2";
   };
   rails-i18n = {
-    dependencies = [
-      "i18n"
-      "railties"
-    ];
-    groups = [
-      "default"
-      "development"
-    ];
+    dependencies = ["i18n" "railties"];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3459,36 +2656,18 @@
     version = "8.0.2";
   };
   railties = {
-    dependencies = [
-      "actionpack"
-      "activesupport"
-      "irb"
-      "rackup"
-      "rake"
-      "thor"
-      "tsort"
-      "zeitwerk"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["actionpack" "activesupport" "irb" "rackup" "rake" "thor" "tsort" "zeitwerk"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1341ccd8gw2gi13dgk8zyw2bl7bh4jlzmygv4snjnkzhcd6h7i5x";
+      sha256 = "10lpmaa7klwllkkfl4nh9nqp3vg2fv3i3gl83y0qkg1clssz8bpz";
       type = "gem";
     };
-    version = "8.0.4.1";
+    version = "8.1.4.1";
   };
   rainbow = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3498,14 +2677,7 @@
     version = "3.1.1";
   };
   rake = {
-    groups = [
-      "default"
-      "development"
-      "opentelemetry"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "opentelemetry" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3515,14 +2687,7 @@
     version = "13.3.0";
   };
   rdf = {
-    dependencies = [
-      "bcp47_spec"
-      "bigdecimal"
-      "link_header"
-      "logger"
-      "ostruct"
-      "readline"
-    ];
+    dependencies = ["bcp47_spec" "bigdecimal" "link_header" "logger" "ostruct" "readline"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3544,18 +2709,8 @@
     version = "0.7.0";
   };
   rdoc = {
-    dependencies = [
-      "erb"
-      "psych"
-      "tsort"
-    ];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    dependencies = ["erb" "psych" "tsort"];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3597,10 +2752,7 @@
   };
   redis-client = {
     dependencies = ["connection_pool"];
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3610,11 +2762,7 @@
     version = "0.26.1";
   };
   regexp_parser = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3625,13 +2773,7 @@
   };
   reline = {
     dependencies = ["io-console"];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3642,10 +2784,7 @@
   };
   request_store = {
     dependencies = ["rack"];
-    groups = [
-      "default"
-      "production"
-    ];
+    groups = ["default" "production"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3655,14 +2794,8 @@
     version = "1.7.0";
   };
   responders = {
-    dependencies = [
-      "actionpack"
-      "railties"
-    ];
-    groups = [
-      "default"
-      "pam_authentication"
-    ];
+    dependencies = ["actionpack" "railties"];
+    groups = ["default" "pam_authentication"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3672,11 +2805,7 @@
     version = "3.2.0";
   };
   rexml = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3696,10 +2825,7 @@
     version = "6.3.0";
   };
   rouge = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3709,10 +2835,7 @@
     version = "4.6.1";
   };
   rpam2 = {
-    groups = [
-      "default"
-      "pam_authentication"
-    ];
+    groups = ["default" "pam_authentication"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3722,10 +2845,7 @@
     version = "4.0.2";
   };
   rqrcode = {
-    dependencies = [
-      "chunky_png"
-      "rqrcode_core"
-    ];
+    dependencies = ["chunky_png" "rqrcode_core"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -3746,15 +2866,8 @@
     version = "2.0.0";
   };
   rspec = {
-    dependencies = [
-      "rspec-core"
-      "rspec-expectations"
-      "rspec-mocks"
-    ];
-    groups = [
-      "default"
-      "test"
-    ];
+    dependencies = ["rspec-core" "rspec-expectations" "rspec-mocks"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3765,11 +2878,7 @@
   };
   rspec-core = {
     dependencies = ["rspec-support"];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3779,15 +2888,8 @@
     version = "3.13.5";
   };
   rspec-expectations = {
-    dependencies = [
-      "diff-lcs"
-      "rspec-support"
-    ];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    dependencies = ["diff-lcs" "rspec-support"];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3808,15 +2910,8 @@
     version = "3.0.0";
   };
   rspec-mocks = {
-    dependencies = [
-      "diff-lcs"
-      "rspec-support"
-    ];
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    dependencies = ["diff-lcs" "rspec-support"];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3826,19 +2921,8 @@
     version = "3.13.5";
   };
   rspec-rails = {
-    dependencies = [
-      "actionpack"
-      "activesupport"
-      "railties"
-      "rspec-core"
-      "rspec-expectations"
-      "rspec-mocks"
-      "rspec-support"
-    ];
-    groups = [
-      "development"
-      "test"
-    ];
+    dependencies = ["actionpack" "activesupport" "railties" "rspec-core" "rspec-expectations" "rspec-mocks" "rspec-support"];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3848,12 +2932,7 @@
     version = "8.0.2";
   };
   rspec-sidekiq = {
-    dependencies = [
-      "rspec-core"
-      "rspec-expectations"
-      "rspec-mocks"
-      "sidekiq"
-    ];
+    dependencies = ["rspec-core" "rspec-expectations" "rspec-mocks" "sidekiq"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -3864,11 +2943,7 @@
     version = "5.2.0";
   };
   rspec-support = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3878,18 +2953,7 @@
     version = "3.13.6";
   };
   rubocop = {
-    dependencies = [
-      "json"
-      "language_server-protocol"
-      "lint_roller"
-      "parallel"
-      "parser"
-      "rainbow"
-      "regexp_parser"
-      "rubocop-ast"
-      "ruby-progressbar"
-      "unicode-display_width"
-    ];
+    dependencies = ["json" "language_server-protocol" "lint_roller" "parallel" "parser" "rainbow" "regexp_parser" "rubocop-ast" "ruby-progressbar" "unicode-display_width"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -3900,14 +2964,8 @@
     version = "1.81.6";
   };
   rubocop-ast = {
-    dependencies = [
-      "parser"
-      "prism"
-    ];
-    groups = [
-      "default"
-      "development"
-    ];
+    dependencies = ["parser" "prism"];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -3917,10 +2975,7 @@
     version = "1.47.1";
   };
   rubocop-capybara = {
-    dependencies = [
-      "lint_roller"
-      "rubocop"
-    ];
+    dependencies = ["lint_roller" "rubocop"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -3931,10 +2986,7 @@
     version = "2.22.1";
   };
   rubocop-i18n = {
-    dependencies = [
-      "lint_roller"
-      "rubocop"
-    ];
+    dependencies = ["lint_roller" "rubocop"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -3945,11 +2997,7 @@
     version = "3.2.3";
   };
   rubocop-performance = {
-    dependencies = [
-      "lint_roller"
-      "rubocop"
-      "rubocop-ast"
-    ];
+    dependencies = ["lint_roller" "rubocop" "rubocop-ast"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -3960,13 +3008,7 @@
     version = "1.26.1";
   };
   rubocop-rails = {
-    dependencies = [
-      "activesupport"
-      "lint_roller"
-      "rack"
-      "rubocop"
-      "rubocop-ast"
-    ];
+    dependencies = ["activesupport" "lint_roller" "rack" "rubocop" "rubocop-ast"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -3977,10 +3019,7 @@
     version = "2.33.4";
   };
   rubocop-rspec = {
-    dependencies = [
-      "lint_roller"
-      "rubocop"
-    ];
+    dependencies = ["lint_roller" "rubocop"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -3991,11 +3030,7 @@
     version = "3.7.0";
   };
   rubocop-rspec_rails = {
-    dependencies = [
-      "lint_roller"
-      "rubocop"
-      "rubocop-rspec"
-    ];
+    dependencies = ["lint_roller" "rubocop" "rubocop-rspec"];
     groups = ["development"];
     platforms = [];
     source = {
@@ -4007,10 +3042,7 @@
   };
   ruby-prof = {
     dependencies = ["base64"];
-    groups = [
-      "development"
-      "test"
-    ];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4020,10 +3052,7 @@
     version = "1.7.2";
   };
   ruby-progressbar = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4033,10 +3062,7 @@
     version = "1.13.0";
   };
   ruby-saml = {
-    dependencies = [
-      "nokogiri"
-      "rexml"
-    ];
+    dependencies = ["nokogiri" "rexml"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4047,10 +3073,7 @@
     version = "1.18.1";
   };
   ruby-vips = {
-    dependencies = [
-      "ffi"
-      "logger"
-    ];
+    dependencies = ["ffi" "logger"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4093,24 +3116,18 @@
     version = "0.5.0";
   };
   sanitize = {
-    dependencies = [
-      "crass"
-      "nokogiri"
-    ];
+    dependencies = ["crass" "nokogiri"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "111r4xdcf6ihdnrs6wkfc6nqdzrjq0z69x9sf83r7ri6fffip796";
+      sha256 = "15vvlwryigvzndh24r8ac2yr837pw1gfz2nd9kd45vk97z54mhc4";
       type = "gem";
     };
-    version = "7.0.0";
+    version = "7.0.2";
   };
   scenic = {
-    dependencies = [
-      "activerecord"
-      "railties"
-    ];
+    dependencies = ["activerecord" "railties"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4121,13 +3138,7 @@
     version = "1.9.0";
   };
   securerandom = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4148,24 +3159,15 @@
     version = "6.5.0";
   };
   sidekiq = {
-    dependencies = [
-      "connection_pool"
-      "json"
-      "logger"
-      "rack"
-      "redis-client"
-    ];
-    groups = [
-      "default"
-      "test"
-    ];
+    dependencies = ["connection_pool" "json" "logger" "rack" "redis-client"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1vpj4jqcvnybc6h6hxpvgq36h311jqz3myax36z9ls8ilnw2y3ns";
+      sha256 = "1mjcm3csall2idnza3w9gvayq3fbpz0k1jsmhsdpgxj6ipddik1p";
       type = "gem";
     };
-    version = "8.0.9";
+    version = "8.0.10";
   };
   sidekiq-bulk = {
     dependencies = ["sidekiq"];
@@ -4179,10 +3181,7 @@
     version = "0.2.0";
   };
   sidekiq-scheduler = {
-    dependencies = [
-      "rufus-scheduler"
-      "sidekiq"
-    ];
+    dependencies = ["rufus-scheduler" "sidekiq"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4193,11 +3192,7 @@
     version = "6.0.1";
   };
   sidekiq-unique-jobs = {
-    dependencies = [
-      "concurrent-ruby"
-      "sidekiq"
-      "thor"
-    ];
+    dependencies = ["concurrent-ruby" "sidekiq" "thor"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4219,10 +3214,7 @@
     version = "4.4.0";
   };
   simple_form = {
-    dependencies = [
-      "actionpack"
-      "activemodel"
-    ];
+    dependencies = ["actionpack" "activemodel"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4233,11 +3225,7 @@
     version = "5.4.0";
   };
   simplecov = {
-    dependencies = [
-      "docile"
-      "simplecov-html"
-      "simplecov_json_formatter"
-    ];
+    dependencies = ["docile" "simplecov-html" "simplecov_json_formatter"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -4248,10 +3236,7 @@
     version = "0.22.0";
   };
   simplecov-html = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4271,10 +3256,7 @@
     version = "0.9.0";
   };
   simplecov_json_formatter = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4284,10 +3266,7 @@
     version = "0.1.4";
   };
   stackprof = {
-    groups = [
-      "development"
-      "test"
-    ];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4319,13 +3298,7 @@
     version = "5.4.0";
   };
   stringio = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4346,12 +3319,7 @@
     version = "2.5.1";
   };
   swd = {
-    dependencies = [
-      "activesupport"
-      "attr_required"
-      "faraday"
-      "faraday-follow_redirects"
-    ];
+    dependencies = ["activesupport" "attr_required" "faraday" "faraday-follow_redirects"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4362,10 +3330,7 @@
     version = "2.0.3";
   };
   sysexits = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4375,10 +3340,7 @@
     version = "1.2.0";
   };
   temple = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4389,10 +3351,7 @@
   };
   terminal-table = {
     dependencies = ["unicode-display_width"];
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4413,10 +3372,7 @@
     version = "1.1.1";
   };
   test-prof = {
-    groups = [
-      "development"
-      "test"
-    ];
+    groups = ["development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4426,13 +3382,7 @@
     version = "1.4.4";
   };
   thor = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4442,10 +3392,7 @@
     version = "1.4.0";
   };
   tilt = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4455,11 +3402,7 @@
     version = "2.6.1";
   };
   timeout = {
-    groups = [
-      "default"
-      "development"
-      "test"
-    ];
+    groups = ["default" "development" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4469,11 +3412,7 @@
     version = "0.4.3";
   };
   tpm-key_attestation = {
-    dependencies = [
-      "bindata"
-      "openssl"
-      "openssl-signature_algorithm"
-    ];
+    dependencies = ["bindata" "openssl" "openssl-signature_algorithm"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4484,13 +3423,7 @@
     version = "0.14.1";
   };
   tsort = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4520,10 +3453,7 @@
     version = "0.7.1";
   };
   tty-prompt = {
-    dependencies = [
-      "pastel"
-      "tty-reader"
-    ];
+    dependencies = ["pastel" "tty-reader"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4534,11 +3464,7 @@
     version = "0.23.1";
   };
   tty-reader = {
-    dependencies = [
-      "tty-cursor"
-      "tty-screen"
-      "wisper"
-    ];
+    dependencies = ["tty-cursor" "tty-screen" "wisper"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4559,10 +3485,7 @@
     version = "0.8.2";
   };
   twitter-text = {
-    dependencies = [
-      "idn-ruby"
-      "unf"
-    ];
+    dependencies = ["idn-ruby" "unf"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4574,13 +3497,7 @@
   };
   tzinfo = {
     dependencies = ["concurrent-ruby"];
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4623,10 +3540,7 @@
   };
   unicode-display_width = {
     dependencies = ["unicode-emoji"];
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4636,10 +3550,7 @@
     version = "3.2.0";
   };
   unicode-emoji = {
-    groups = [
-      "default"
-      "development"
-    ];
+    groups = ["default" "development"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4649,29 +3560,17 @@
     version = "4.1.0";
   };
   uri = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0jrl2vkdvc5aq8q3qvjmmrgjxfm784w8h7fal19qg7q7gh9msj1l";
+      sha256 = "1ijpbj7mdrq7rhpq2kb51yykhrs2s54wfs6sm9z3icgz4y6sb7rp";
       type = "gem";
     };
-    version = "1.0.4";
+    version = "1.1.1";
   };
   useragent = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4681,10 +3580,7 @@
     version = "0.16.11";
   };
   validate_url = {
-    dependencies = [
-      "activemodel"
-      "public_suffix"
-    ];
+    dependencies = ["activemodel" "public_suffix"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4695,10 +3591,7 @@
     version = "1.0.15";
   };
   vite_rails = {
-    dependencies = [
-      "railties"
-      "vite_ruby"
-    ];
+    dependencies = ["railties" "vite_ruby"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4709,28 +3602,19 @@
     version = "3.0.19";
   };
   vite_ruby = {
-    dependencies = [
-      "dry-cli"
-      "logger"
-      "mutex_m"
-      "rack-proxy"
-      "zeitwerk"
-    ];
+    dependencies = ["dry-cli" "logger" "mutex_m" "rack-proxy" "zeitwerk"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0wj9ia0s7vywn66pf2jn49pfsy5h5rncjjwhaymwq32r3f2pq2p1";
+      sha256 = "1k8df709ajljxx9avmv81rlsq6hrbcfi8pkmas9n7qbar1qnaa2i";
       type = "gem";
     };
-    version = "3.9.2";
+    version = "3.11.1";
   };
   warden = {
     dependencies = ["rack"];
-    groups = [
-      "default"
-      "pam_authentication"
-    ];
+    groups = ["default" "pam_authentication"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4740,30 +3624,18 @@
     version = "1.2.9";
   };
   webauthn = {
-    dependencies = [
-      "android_key_attestation"
-      "bindata"
-      "cbor"
-      "cose"
-      "openssl"
-      "safety_net_attestation"
-      "tpm-key_attestation"
-    ];
+    dependencies = ["android_key_attestation" "bindata" "cbor" "cose" "openssl" "safety_net_attestation" "tpm-key_attestation"];
     groups = ["default"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1z710ndfr9yajywhji8mr5gc3j3wnr0alq754q15nh7k73wgbrlv";
+      sha256 = "19jx764nc5k8c1h0f1krgr5119vfqfpqa3af7iwapjkqi5q0953c";
       type = "gem";
     };
-    version = "3.4.3";
+    version = "3.4.5";
   };
   webfinger = {
-    dependencies = [
-      "activesupport"
-      "faraday"
-      "faraday-follow_redirects"
-    ];
+    dependencies = ["activesupport" "faraday" "faraday-follow_redirects"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4774,11 +3646,7 @@
     version = "2.1.3";
   };
   webmock = {
-    dependencies = [
-      "addressable"
-      "crack"
-      "hashdiff"
-    ];
+    dependencies = ["addressable" "crack" "hashdiff"];
     groups = ["test"];
     platforms = [];
     source = {
@@ -4789,10 +3657,7 @@
     version = "3.26.0";
   };
   webpush = {
-    dependencies = [
-      "hkdf"
-      "jwt"
-    ];
+    dependencies = ["hkdf" "jwt"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -4815,31 +3680,25 @@
     version = "1.9.1";
   };
   websocket-driver = {
-    dependencies = [
-      "base64"
-      "websocket-extensions"
-    ];
+    dependencies = ["base64" "websocket-extensions"];
     groups = ["test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0qj9dmkmgahmadgh88kydb7cv15w13l1fj3kk9zz28iwji5vl3gd";
+      sha256 = "0xpm74rr517v5j7h3gs0qp9yh6i8yqjgg3pcibjfqivkk3ybf2g2";
       type = "gem";
     };
-    version = "0.8.0";
+    version = "0.9.2";
   };
   websocket-extensions = {
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0hc2g9qps8lmhibl5baa91b4qx8wqw872rgwagml78ydj8qacsqw";
+      sha256 = "0lh79xskkg4bhi4mmlw154darg8am7k9wzp6cjsr90i1g6ysm4hl";
       type = "gem";
     };
-    version = "0.1.5";
+    version = "0.3.0";
   };
   wisper = {
     groups = ["default"];
@@ -4863,10 +3722,7 @@
   };
   xpath = {
     dependencies = ["nokogiri"];
-    groups = [
-      "default"
-      "test"
-    ];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
@@ -4876,13 +3732,7 @@
     version = "3.2.0";
   };
   zeitwerk = {
-    groups = [
-      "default"
-      "development"
-      "pam_authentication"
-      "production"
-      "test"
-    ];
+    groups = ["default" "development" "pam_authentication" "production" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];

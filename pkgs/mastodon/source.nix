@@ -1,28 +1,27 @@
 # Source of the Mastodon package: the ushitora-anqou/mastodon fork at a pinned
 # tag. The tag is bumped by hand (there is no update script).
 #
-# gemset.nix and missing-hashes.json are the ones nixpkgs had for upstream
-# 4.5.11 (nixpkgs commit 30af2c2b67ac): the fork's Gemfile.lock and yarn.lock
-# are identical to upstream v4.5.11, so they are reused as is. When bumping the
-# tag, regenerate both (see CLAUDE.md).
+# gemset.nix and missing-hashes.json are generated from the tag's Gemfile.lock
+# and yarn.lock with bundix and `yarn-berry-fetcher missing-hashes` (see
+# CLAUDE.md). When bumping the tag, regenerate both and recompute both hashes.
 {
   fetchFromGitHub,
   applyPatches,
   patches ? [],
 }: let
-  version = "4.5.11.0";
+  version = "4.5.26.0";
 in
   applyPatches {
     src = fetchFromGitHub {
       owner = "ushitora-anqou";
       repo = "mastodon";
       rev = "${version}";
-      hash = "sha256-ZQPM5tI8uhbpTJBUwMXWVP186nE61ds+GVMfUEAEb1I=";
+      hash = "sha256-1Z4Og0g6OvtAM3IPGBDqCXfCqXiYwCYY7ky5wnPUpsA=";
       passthru = {
         inherit version;
         # Hash of the yarn offline cache. It covers yarn.lock *after* the patch
         # below is applied, so changing the patch means recomputing this.
-        yarnHash = "sha256-Y2t6c/AGOEp9KavI7yCYClGu0BhKtU70vq6+cJoDE58=";
+        yarnHash = "sha256-3cczWs2C7YUpKuoE/EnFJEQNcjOWhp+jaLkmdJrQiMA=";
         yarnMissingHashes = ./missing-hashes.json;
       };
     };
