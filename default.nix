@@ -20,7 +20,9 @@
   claude-auto-retry = pkgs.callPackage ./pkgs/claude-auto-retry {};
   grim = pkgs.callPackage ./pkgs/grim {};
   karukan = pkgs.callPackage ./pkgs/karukan {};
-  mastodon = pkgs.callPackage ./pkgs/mastodon/package.nix {};
+  mastodon45 = pkgs.callPackage ./pkgs/mastodon45/package.nix {};
+  mastodon46 = pkgs.callPackage ./pkgs/mastodon46/package.nix {};
+  mastodon = mastodon46;
   paseo = pkgs.callPackage ./pkgs/paseo/package.nix {};
   siano = pkgs.linuxPackages.callPackage ./pkgs/siano {};
   sidekiq-prometheus-exporter = pkgs.callPackage ./pkgs/sidekiq-prometheus-exporter/package.nix {};
