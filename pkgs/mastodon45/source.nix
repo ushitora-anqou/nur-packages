@@ -1,5 +1,5 @@
-# Source of the Mastodon package: the ushitora-anqou/mastodon fork at a pinned
-# tag. The tag is bumped by hand (there is no update script).
+# Source of the Mastodon 4.5 package: the ushitora-anqou/mastodon fork at a
+# pinned tag. The tag is bumped by hand (there is no update script).
 #
 # gemset.nix and missing-hashes.json are generated from the tag's Gemfile.lock
 # and yarn.lock with bundix and `yarn-berry-fetcher missing-hashes` (see

@@ -1,13 +1,18 @@
-# Mastodon built from the ushitora-anqou/mastodon fork (see source.nix for the
-# pinned tag and the patches).
+# Mastodon built from the ushitora-anqou/mastodon fork (see
+# pkgs/mastodon45/source.nix and pkgs/mastodon46/source.nix for the pinned tags
+# and the patches).
 #
-# package.nix is taken from nixpkgs (pkgs/by-name/ma/mastodon/package.nix) with
-# these changes:
+# This file is the version-independent builder. package.nix is taken from
+# nixpkgs (pkgs/by-name/ma/mastodon/package.nix) with these changes:
 # - `nixosTests` and `passthru` are dropped: the version is pinned by hand and
 #   the package has no update script on purpose
-# - the sw.js gzip step is kept: this release still ships a service worker
-#   (public/packs/sw.js), so its gzip variant is created to keep the
-#   public/sw.js.gz symlink valid
+# - the sources are passed in per version (`sourceDir`) so that mastodon45 and
+#   mastodon46 can coexist in the same package set
+# - the sw.js gzip step is optional (`gzipServiceWorker`): 4.5 builds its
+#   service worker in a separate VitePWA step that is not covered by
+#   rollup-plugin-gzip, so public/packs/sw.js.gz has to be created by hand to
+#   keep the public/sw.js.gz symlink valid. 4.6 builds sw.js as a regular
+#   Vite entry point, which rollup-plugin-gzip already compresses.
 {
   lib,
   stdenv,
@@ -21,13 +26,16 @@
   python3,
   # Allow building a fork or custom version of Mastodon:
   pname ? "mastodon",
+  # Directory holding source.nix, gemset.nix and missing-hashes.json
+  sourceDir ? ./.,
   version ? srcOverride.version,
   patches ? [],
   # src is a package
-  srcOverride ? callPackage ./source.nix {inherit patches;},
-  gemset ? ./. + "/gemset.nix",
+  srcOverride ? callPackage (sourceDir + "/source.nix") {inherit patches;},
+  gemset ? sourceDir + "/gemset.nix",
   yarnHash ? srcOverride.yarnHash,
   yarnMissingHashes ? srcOverride.yarnMissingHashes,
+  gzipServiceWorker ? false,
 }: let
   nodejs-slim = nodejs-slim_24;
   ruby = ruby_3_4;
@@ -97,10 +105,11 @@ in
         find public/assets -type f -regextype posix-extended -iregex '.*\.(css|html|js|json|svg)' \
           -exec gzip --best --keep --force {} ';' \
           -exec brotli --best --keep {} ';'
-        # This release still has a service worker; newer nixpkgs' package.nix
-        # dropped this line because later releases no longer ship it.
-        gzip --best --keep public/packs/sw.js
-
+        ${lib.optionalString gzipServiceWorker ''
+          # This release still has a service worker; newer nixpkgs' package.nix
+          # dropped this line because later releases no longer ship it.
+          gzip --best --keep public/packs/sw.js
+        ''}
         find public/packs -type f -regextype posix-extended -iregex '.*\.(css|js|json|svg)' \
           -exec brotli --best --keep {} ';'
 
